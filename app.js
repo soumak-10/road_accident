@@ -6,6 +6,8 @@ document.addEventListener('DOMContentLoaded', async function() {
     let icuOnly = false;
     let selectedTraumaLevel = null;
     let selectedSpecialty = null;
+    let activeCompareCard = null;
+    let comparisonPanel = null;
     let map;
     let hospitalMarkers = [];
 
