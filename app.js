@@ -681,7 +681,8 @@ document.addEventListener('DOMContentLoaded', async function() {
     patientTypeContainer.style.cssText = `
         position: fixed;
         top: 12px;
-        left: calc(340px + 12px);
+        left: 50%;
+        transform: translateX(-50%);
         background: var(--panel);
         border: 1px solid var(--panel-border);
         border-radius: 12px;
