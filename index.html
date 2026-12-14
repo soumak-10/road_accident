@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Hour Router - Emergency Care</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin=""/>
+    <link rel="stylesheet" href="style.css?v=3">
+    <meta name="description" content="Golden Hour Router - Find nearest trauma centers within the critical first hour of emergency medical care">
+</head>
+<body>
+    <div id="app">
+        <!-- Loading Overlay -->
+        <div id="loading-overlay" class="loading-overlay">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <h2>Golden Hour Router</h2>
+                <p>Finding optimal emergency routes...</p>
+            </div>
+        </div>
+
+        <!-- Notification Container -->
+        <div id="notifications" class="notifications"></div>
+
+        <!-- Input Panel -->
+        <div class="input-panel" id="input-panel">
+            <div class="panel-header">
+                <h1>Emergency Response</h1>
+                <span class="emergency-badge">🚨 CRITICAL CARE</span>
+            </div>
+
+            <div class="input-group">
+                <label for="incident-input">Incident Location</label>
+                <div class="input-wrapper">
+                    <input type="text" id="incident-input" placeholder="Enter address, city, or drop on map">
+                    <button id="search-btn" class="search-btn">🔍</button>
+                </div>
+                <button id="current-location-btn" class="location-btn">
+                    📍 Share My Current Location
+                </button>
+                <small class="hint">All India</small>
+            </div>
+
+            <div class="input-group">
+                <label for="patient-age">Patient Age</label>
+                <input type="number" id="patient-age" min="0" max="120" value="35">
+            </div>
+
+            <div class="input-group">
+                <label>Patient Condition</label>
+                <div class="condition-options">
+                    <button class="condition-btn active" data-condition="trauma">Trauma</button>
+                    <button class="condition-btn" data-condition="chest">Chest Pain</button>
+                    <button class="condition-btn" data-condition="stroke">Stroke</button>
+                    <button class="condition-btn" data-condition="other">Other</button>
+                </div>
+                <div class="trauma-level-options">
+                    <button class="trauma-level-btn active" data-level="Level 1">L1</button>
+                    <button class="trauma-level-btn" data-level="Level 2">L2</button>
+                    <button class="trauma-level-btn" data-level="Level 3">L3</button>
+                </div>
+                <div class="specialty-options">
+                    <button class="specialty-btn active" data-specialty="All">All</button>
+                    <button class="specialty-btn" data-specialty="Neurosurgery">Neuro</button>
+                    <button class="specialty-btn" data-specialty="Orthopedics">Ortho</button>
+                    <button class="specialty-btn" data-specialty="Emergency">Emergency</button>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="icu-only" checked>
+                    <span>Require ICU availability</span>
+                </label>
+            </div>
+
+            <button id="route-btn" class="route-btn primary-btn">
+                <span id="route-btn-text">Find Nearest Trauma Center</span>
+                <span id="route-btn-loader" class="loader hidden"></span>
+            </button>
+
+            <div class="quick-locations">
+                <span>Quick Locations:</span>
+                <button class="quick-location" data-location="kolkata">Kolkata</button>
+                <button class="quick-location" data-location="mumbai">Mumbai</button>
+                <button class="quick-location" data-location="delhi">Delhi</button>
+                <button class="quick-location" data-location="bengaluru">Bengaluru</button>
+                <button class="quick-location" data-location="chennai">Chennai</button>
+            </div>
+        </div>
+
+        <!-- Map Container -->
+        <div id="map" class="map-container"></div>
+
+        <!-- Results Panel -->
+        <div class="results-panel" id="results-panel">
+            <div class="panel-header">
+                <h2>Available Trauma Centers</h2>
+                <span id="results-count">0 hospitals found</span>
+            </div>
+            <div class="refresh-controls" style="margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                <button id="refresh-btn" class="refresh-btn" style="background: #e9ecef; border: 1px solid #dee2e6; color: #6c757d; padding: 6px 12px; border-radius: 20px; font-size: 12px; cursor: pointer; transition: all 0.2s;">Refresh Availability</button>
+                <small style="color: #6c757d; font-size: 11px;">Simulated real-time updates</small>
+                <div style="display: flex; align-items: gap: 4px;">
+                    <button id="share-btn" class="share-btn" style="padding: 6px 12px; background: var(--accent); color: white; border: none; border-radius: 6px; font-size: 12px; cursor: pointer; white-space: nowrap;">Share</button>
+                </div>
+            </div>
+            <div id="results-list" class="results-list">
+                <div class="empty-state">
+                    <div class="empty-icon">🏥</div>
+                    <h3>Enter an incident location</h3>
+                    <p>Find the nearest trauma centers within the Golden Hour</p>
+                </div>
+            </div>
+            <button id="view-all-btn" class="view-all-btn">
+                View All Hospitals on Map
+            </button>
+        </div>
+    </div>
+
+    <!-- Hospital Detail Modal -->
+    <div id="hospital-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Result Card Template (for cloning) -->
+    <template id="result-card-template">
+        <div class="result-card">
+            <div class="card-header">
+                <span class="trauma-badge trauma-level-1">Level 1</span>
+                <span class="hospital-type">Private Tertiary</span>
+            </div>
+            <h3 class="hospital-name"></h3>
+            <p class="hospital-city"></p>
+            <div class="card-body">
+                <div class="beds-info">
+                    <div class="bed-item">
+                        <span class="bed-count ICU-badge">5</span>
+                        <span class="bed-label">ICU</span>
+                    </div>
+                    <div class="bed-item">
+                        <span class="bed-count CCU-badge">8</span>
+                        <span class="bed-label">CCU</span>
+                    </div>
+                    <div class="bed-item">
+                        <span class="bed-count general-badge">120</span>
+                        <span class="bed-label">General</span>
+                    </div>
+                </div>
+                <div class="time-info">
+                    <div class="distance">
+                        <span class="distance-value">2.3</span>
+                        <span class="distance-unit">km</span>
+                    </div>
+                    <div class="travel-time">
+                        <span class="time-value">15</span>
+                        <span class="time-unit">min</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a class="ambulance-btn" href="tel:108">🚑 Call Ambulance (108)</a>
+                <button class="detail-btn">View Details</button>
+            </div>
+        </div>
+    </template>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script src="app.js?v=3"></script>
+</body>
+</html>

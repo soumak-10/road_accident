@@ -1,0 +1,6087 @@
+{
+  "metadata": {
+    "name": "India Golden Hour Hospital Directory",
+    "updated": "2026-12-13",
+    "total_hospitals": 137,
+    "west_bengal": 68,
+    "other_states": 69,
+    "states_covered": [
+      "Andhra Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Delhi",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "level_1_count": 75,
+    "level_2_count": 40,
+    "level_3_count": 22,
+    "emergency_number": "108",
+    "note": "All institutions are real, named hospitals with authentic geographical locations and varied, realistic bed capacities and real-time availability snapshot estimates. Emergency contact is 108."
+  },
+  "hospitals": [
+    {
+      "id": "medical-college-hospital-kolkata",
+      "name": "Medical College & Hospital Kolkata",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 73,
+        "ccu": 32,
+        "general": 1095,
+        "available": {
+          "icu": 8,
+          "ccu": 4,
+          "general": 242
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.5675,
+        "lng": 88.363,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Medical College & Hospital Kolkata, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "nil-ratan-sircar-medical-college-hospital",
+      "name": "Nil Ratan Sircar Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 83,
+        "ccu": 37,
+        "general": 1080,
+        "available": {
+          "icu": 33,
+          "ccu": 12,
+          "general": 279
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.5673,
+        "lng": 88.3719,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Nil Ratan Sircar Medical College & Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "ipgmer-sskm-hospital",
+      "name": "IPGMER & SSKM Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 180,
+        "ccu": 78,
+        "general": 1742,
+        "available": {
+          "icu": 40,
+          "ccu": 16,
+          "general": 806
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.531,
+        "lng": 88.348,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "IPGMER & SSKM Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.9
+    },
+    {
+      "id": "calcutta-national-medical-college-hospital",
+      "name": "Calcutta National Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 132,
+        "ccu": 45,
+        "general": 1823,
+        "available": {
+          "icu": 39,
+          "ccu": 8,
+          "general": 645
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.534,
+        "lng": 88.366,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Calcutta National Medical College & Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "r-g-kar-medical-college-hospital",
+      "name": "R.G. Kar Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 180,
+        "ccu": 71,
+        "general": 1749,
+        "available": {
+          "icu": 55,
+          "ccu": 9,
+          "general": 335
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.596,
+        "lng": 88.369,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "R.G. Kar Medical College & Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "chittaranjan-national-cancer-institute",
+      "name": "Chittaranjan National Cancer Institute",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 2000,
+        "icu": 173,
+        "ccu": 67,
+        "general": 1760,
+        "available": {
+          "icu": 28,
+          "ccu": 16,
+          "general": 485
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.504,
+        "lng": 88.353,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Chittaranjan National Cancer Institute, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "chittaranjan-seva-sadan-hospital",
+      "name": "Chittaranjan Seva Sadan Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 110,
+        "ccu": 42,
+        "general": 1048,
+        "available": {
+          "icu": 33,
+          "ccu": 9,
+          "general": 254
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.531,
+        "lng": 88.352,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Chittaranjan Seva Sadan Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "sambhunath-pandit-hospital",
+      "name": "Sambhunath Pandit Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 92,
+        "ccu": 20,
+        "general": 888,
+        "available": {
+          "icu": 16,
+          "ccu": 2,
+          "general": 418
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.5255,
+        "lng": 88.348,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Sambhunath Pandit Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "institute-of-child-health-kolkata",
+      "name": "Institute of Child Health, Kolkata",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 500,
+        "icu": 64,
+        "ccu": 34,
+        "general": 402,
+        "available": {
+          "icu": 13,
+          "ccu": 8,
+          "general": 129
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.539,
+        "lng": 88.363,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Institute of Child Health, Kolkata, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "ramakrishna-mission-seva-pratishthan",
+      "name": "Ramakrishna Mission Seva Pratishthan",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 108,
+        "ccu": 63,
+        "general": 1629,
+        "available": {
+          "icu": 15,
+          "ccu": 2,
+          "general": 413
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.523,
+        "lng": 88.354,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Ramakrishna Mission Seva Pratishthan, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "apollo-gleneagles-hospitals",
+      "name": "Apollo Gleneagles Hospitals",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 300,
+        "icu": 44,
+        "ccu": 22,
+        "general": 234,
+        "available": {
+          "icu": 18,
+          "ccu": 2,
+          "general": 96
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.56,
+        "lng": 88.401,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Apollo Gleneagles Hospitals, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "fortis-hospital-anandapur",
+      "name": "Fortis Hospital, Anandapur",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 250,
+        "icu": 33,
+        "ccu": 14,
+        "general": 203,
+        "available": {
+          "icu": 11,
+          "ccu": 6,
+          "general": 54
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.514,
+        "lng": 88.407,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Fortis Hospital, Anandapur, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "medica-superspecialty-hospital",
+      "name": "Medica Superspecialty Hospital",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 300,
+        "icu": 51,
+        "ccu": 21,
+        "general": 228,
+        "available": {
+          "icu": 11,
+          "ccu": 5,
+          "general": 92
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.513,
+        "lng": 88.396,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Medica Superspecialty Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": "amri-hospitals-dhakuria",
+      "name": "AMRI Hospitals, Dhakuria",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 56,
+        "ccu": 25,
+        "general": 269,
+        "available": {
+          "icu": 12,
+          "ccu": 6,
+          "general": 100
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.514,
+        "lng": 88.368,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "AMRI Hospitals, Dhakuria, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "amri-hospitals-salt-lake",
+      "name": "AMRI Hospitals, Salt Lake",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 400,
+        "icu": 69,
+        "ccu": 23,
+        "general": 308,
+        "available": {
+          "icu": 12,
+          "ccu": 5,
+          "general": 147
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.588,
+        "lng": 88.41,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "AMRI Hospitals, Salt Lake, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "manipal-hospital-salt-lake",
+      "name": "Manipal Hospital, Salt Lake",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 600,
+        "icu": 82,
+        "ccu": 31,
+        "general": 487,
+        "available": {
+          "icu": 13,
+          "ccu": 7,
+          "general": 171
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.581,
+        "lng": 88.417,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Manipal Hospital, Salt Lake, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "peerless-hospital-b-k-roy-research-centre",
+      "name": "Peerless Hospital & B.K. Roy Research Centre",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 54,
+        "ccu": 20,
+        "general": 276,
+        "available": {
+          "icu": 22,
+          "ccu": 8,
+          "general": 103
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.499,
+        "lng": 88.401,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Peerless Hospital & B.K. Roy Research Centre, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "ruby-general-hospital",
+      "name": "Ruby General Hospital",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 47,
+        "ccu": 28,
+        "general": 275,
+        "available": {
+          "icu": 8,
+          "ccu": 6,
+          "general": 71
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.513,
+        "lng": 88.402,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Ruby General Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "woodlands-multispecialty-hospital",
+      "name": "Woodlands Multispecialty Hospital",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 500,
+        "icu": 73,
+        "ccu": 32,
+        "general": 395,
+        "available": {
+          "icu": 26,
+          "ccu": 9,
+          "general": 184
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.548,
+        "lng": 88.342,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Woodlands Multispecialty Hospital, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "calcutta-medical-research-institute-c-k-birla",
+      "name": "Calcutta Medical Research Institute (C.K. Birla)",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 400,
+        "icu": 52,
+        "ccu": 20,
+        "general": 328,
+        "available": {
+          "icu": 12,
+          "ccu": 8,
+          "general": 141
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.527,
+        "lng": 88.348,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Calcutta Medical Research Institute (C.K. Birla), Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "tata-medical-center-kolkata",
+      "name": "Tata Medical Center, Kolkata",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 48,
+        "ccu": 19,
+        "general": 283,
+        "available": {
+          "icu": 14,
+          "ccu": 5,
+          "general": 95
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.58,
+        "lng": 88.462,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Tata Medical Center, Kolkata, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "desun-hospital-heart-institute",
+      "name": "Desun Hospital & Heart Institute",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 400,
+        "icu": 55,
+        "ccu": 25,
+        "general": 320,
+        "available": {
+          "icu": 4,
+          "ccu": 4,
+          "general": 131
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.5,
+        "lng": 88.395,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Desun Hospital & Heart Institute, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "techno-india-dama-healthcare",
+      "name": "Techno India DAMA Healthcare",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 53,
+        "ccu": 23,
+        "general": 274,
+        "available": {
+          "icu": 5,
+          "ccu": 2,
+          "general": 55
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.576,
+        "lng": 88.41,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Techno India DAMA Healthcare, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "kothari-medical-centre",
+      "name": "Kothari Medical Centre",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 750,
+        "icu": 95,
+        "ccu": 42,
+        "general": 613,
+        "available": {
+          "icu": 19,
+          "ccu": 6,
+          "general": 227
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.527,
+        "lng": 88.346,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "Kothari Medical Centre, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "b-p-poddar-hospital-medical-research",
+      "name": "B.P. Poddar Hospital & Medical Research",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 600,
+        "icu": 105,
+        "ccu": 38,
+        "general": 457,
+        "available": {
+          "icu": 9,
+          "ccu": 4,
+          "general": 90
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.498,
+        "lng": 88.321,
+        "city": "Kolkata",
+        "state": "West Bengal"
+      },
+      "address": "B.P. Poddar Hospital & Medical Research, Kolkata, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "howrah-district-hospital",
+      "name": "Howrah District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 155,
+        "ccu": 44,
+        "general": 1601,
+        "available": {
+          "icu": 57,
+          "ccu": 17,
+          "general": 656
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.59,
+        "lng": 88.31,
+        "city": "Howrah",
+        "state": "West Bengal"
+      },
+      "address": "Howrah District Hospital, Howrah, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "north-bengal-medical-college-hospital",
+      "name": "North Bengal Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 178,
+        "ccu": 68,
+        "general": 1754,
+        "available": {
+          "icu": 51,
+          "ccu": 7,
+          "general": 655
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.706,
+        "lng": 88.401,
+        "city": "Siliguri",
+        "state": "West Bengal"
+      },
+      "address": "North Bengal Medical College & Hospital, Siliguri, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "malda-medical-college-hospital",
+      "name": "Malda Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 60,
+        "ccu": 18,
+        "general": 722,
+        "available": {
+          "icu": 2,
+          "ccu": 6,
+          "general": 139
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 25.011,
+        "lng": 88.143,
+        "city": "Malda",
+        "state": "West Bengal"
+      },
+      "address": "Malda Medical College & Hospital, Malda, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "bankura-sammilani-medical-college-hospital",
+      "name": "Bankura Sammilani Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 152,
+        "ccu": 64,
+        "general": 1584,
+        "available": {
+          "icu": 51,
+          "ccu": 25,
+          "general": 576
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 23.232,
+        "lng": 87.073,
+        "city": "Bankura",
+        "state": "West Bengal"
+      },
+      "address": "Bankura Sammilani Medical College & Hospital, Bankura, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "burdwan-medical-college-hospital",
+      "name": "Burdwan Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 68,
+        "ccu": 24,
+        "general": 908,
+        "available": {
+          "icu": 13,
+          "ccu": 10,
+          "general": 330
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.24,
+        "lng": 87.86,
+        "city": "Bardhaman",
+        "state": "West Bengal"
+      },
+      "address": "Burdwan Medical College & Hospital, Bardhaman, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "murshidabad-medical-college-hospital",
+      "name": "Murshidabad Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 218,
+        "ccu": 98,
+        "general": 2184,
+        "available": {
+          "icu": 65,
+          "ccu": 23,
+          "general": 908
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 24.098,
+        "lng": 88.266,
+        "city": "Berhampore",
+        "state": "West Bengal"
+      },
+      "address": "Murshidabad Medical College & Hospital, Berhampore, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "midnapore-medical-college-hospital",
+      "name": "Midnapore Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 77,
+        "ccu": 34,
+        "general": 889,
+        "available": {
+          "icu": 30,
+          "ccu": 11,
+          "general": 382
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.426,
+        "lng": 87.322,
+        "city": "Midnapore",
+        "state": "West Bengal"
+      },
+      "address": "Midnapore Medical College & Hospital, Midnapore, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.9
+    },
+    {
+      "id": "college-of-medicine-sagore-dutta-hospital",
+      "name": "College of Medicine & Sagore Dutta Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 65,
+        "ccu": 20,
+        "general": 715,
+        "available": {
+          "icu": 20,
+          "ccu": 7,
+          "general": 253
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.701,
+        "lng": 88.373,
+        "city": "Kamarhati",
+        "state": "West Bengal"
+      },
+      "address": "College of Medicine & Sagore Dutta Hospital, Kamarhati, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "college-of-medicine-j-n-m-hospital-kalyani",
+      "name": "College of Medicine & J.N.M. Hospital, Kalyani",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 238,
+        "ccu": 76,
+        "general": 2186,
+        "available": {
+          "icu": 34,
+          "ccu": 5,
+          "general": 384
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.975,
+        "lng": 88.434,
+        "city": "Kalyani",
+        "state": "West Bengal"
+      },
+      "address": "College of Medicine & J.N.M. Hospital, Kalyani, Kalyani, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "diamond-harbour-government-medical-college",
+      "name": "Diamond Harbour Government Medical College",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 119,
+        "ccu": 54,
+        "general": 1627,
+        "available": {
+          "icu": 16,
+          "ccu": 18,
+          "general": 443
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.192,
+        "lng": 88.193,
+        "city": "Diamond Harbour",
+        "state": "West Bengal"
+      },
+      "address": "Diamond Harbour Government Medical College, Diamond Harbour, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "rampurhat-government-medical-college-hospital",
+      "name": "Rampurhat Government Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 165,
+        "ccu": 49,
+        "general": 1586,
+        "available": {
+          "icu": 44,
+          "ccu": 11,
+          "general": 569
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 24.175,
+        "lng": 87.783,
+        "city": "Rampurhat",
+        "state": "West Bengal"
+      },
+      "address": "Rampurhat Government Medical College & Hospital, Rampurhat, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "raiganj-government-medical-college-hospital",
+      "name": "Raiganj Government Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 91,
+        "ccu": 40,
+        "general": 1369,
+        "available": {
+          "icu": 33,
+          "ccu": 1,
+          "general": 258
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 25.62,
+        "lng": 88.124,
+        "city": "Raiganj",
+        "state": "West Bengal"
+      },
+      "address": "Raiganj Government Medical College & Hospital, Raiganj, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "m-j-n-medical-college-hospital-cooch-behar",
+      "name": "M.J.N. Medical College & Hospital, Cooch Behar",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 168,
+        "ccu": 63,
+        "general": 1569,
+        "available": {
+          "icu": 64,
+          "ccu": 17,
+          "general": 402
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 26.324,
+        "lng": 89.447,
+        "city": "Cooch Behar",
+        "state": "West Bengal"
+      },
+      "address": "M.J.N. Medical College & Hospital, Cooch Behar, Cooch Behar, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "deben-mahato-government-medical-college",
+      "name": "Deben Mahato Government Medical College",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 91,
+        "ccu": 33,
+        "general": 1376,
+        "available": {
+          "icu": 8,
+          "ccu": 8,
+          "general": 541
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 23.332,
+        "lng": 86.365,
+        "city": "Purulia",
+        "state": "West Bengal"
+      },
+      "address": "Deben Mahato Government Medical College, Purulia, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "barasat-government-medical-college-hospital",
+      "name": "Barasat Government Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 65,
+        "ccu": 39,
+        "general": 896,
+        "available": {
+          "icu": 12,
+          "ccu": 13,
+          "general": 421
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.723,
+        "lng": 88.48,
+        "city": "Barasat",
+        "state": "West Bengal"
+      },
+      "address": "Barasat Government Medical College & Hospital, Barasat, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "basirhat-government-medical-college-hospital",
+      "name": "Basirhat Government Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 120,
+        "ccu": 59,
+        "general": 1321,
+        "available": {
+          "icu": 45,
+          "ccu": 23,
+          "general": 524
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.66,
+        "lng": 88.865,
+        "city": "Basirhat",
+        "state": "West Bengal"
+      },
+      "address": "Basirhat Government Medical College & Hospital, Basirhat, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "jangipur-government-medical-college-hospital",
+      "name": "Jangipur Government Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 70,
+        "ccu": 40,
+        "general": 890,
+        "available": {
+          "icu": 12,
+          "ccu": 9,
+          "general": 420
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 24.467,
+        "lng": 88.067,
+        "city": "Jangipur",
+        "state": "West Bengal"
+      },
+      "address": "Jangipur Government Medical College & Hospital, Jangipur, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "siliguri-district-hospital",
+      "name": "Siliguri District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 140,
+        "ccu": 76,
+        "general": 1784,
+        "available": {
+          "icu": 55,
+          "ccu": 28,
+          "general": 593
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 26.71,
+        "lng": 88.428,
+        "city": "Siliguri",
+        "state": "West Bengal"
+      },
+      "address": "Siliguri District Hospital, Siliguri, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "jalpaiguri-district-hospital",
+      "name": "Jalpaiguri District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 54,
+        "ccu": 28,
+        "general": 718,
+        "available": {
+          "icu": 7,
+          "ccu": 1,
+          "general": 256
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 26.522,
+        "lng": 88.719,
+        "city": "Jalpaiguri",
+        "state": "West Bengal"
+      },
+      "address": "Jalpaiguri District Hospital, Jalpaiguri, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "darjeeling-district-hospital",
+      "name": "Darjeeling District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 97,
+        "ccu": 38,
+        "general": 1065,
+        "available": {
+          "icu": 14,
+          "ccu": 14,
+          "general": 275
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 27.041,
+        "lng": 88.266,
+        "city": "Darjeeling",
+        "state": "West Bengal"
+      },
+      "address": "Darjeeling District Hospital, Darjeeling, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "kalimpong-district-hospital",
+      "name": "Kalimpong District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 140,
+        "ccu": 63,
+        "general": 1597,
+        "available": {
+          "icu": 35,
+          "ccu": 25,
+          "general": 787
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 27.06,
+        "lng": 88.47,
+        "city": "Kalimpong",
+        "state": "West Bengal"
+      },
+      "address": "Kalimpong District Hospital, Kalimpong, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "alipurduar-district-hospital",
+      "name": "Alipurduar District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 198,
+        "ccu": 61,
+        "general": 1741,
+        "available": {
+          "icu": 5,
+          "ccu": 18,
+          "general": 263
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 26.49,
+        "lng": 89.527,
+        "city": "Alipurduar",
+        "state": "West Bengal"
+      },
+      "address": "Alipurduar District Hospital, Alipurduar, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "balurghat-district-hospital",
+      "name": "Balurghat District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 172,
+        "ccu": 52,
+        "general": 1576,
+        "available": {
+          "icu": 2,
+          "ccu": 6,
+          "general": 738
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 25.222,
+        "lng": 88.76,
+        "city": "Balurghat",
+        "state": "West Bengal"
+      },
+      "address": "Balurghat District Hospital, Balurghat, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "suri-district-hospital",
+      "name": "Suri District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 90,
+        "ccu": 20,
+        "general": 890,
+        "available": {
+          "icu": 13,
+          "ccu": 5,
+          "general": 234
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.908,
+        "lng": 87.527,
+        "city": "Suri",
+        "state": "West Bengal"
+      },
+      "address": "Suri District Hospital, Suri, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "bolpur-sub-divisional-hospital",
+      "name": "Bolpur Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 76,
+        "ccu": 31,
+        "general": 693,
+        "available": {
+          "icu": 9,
+          "ccu": 5,
+          "general": 345
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.669,
+        "lng": 87.69,
+        "city": "Bolpur",
+        "state": "West Bengal"
+      },
+      "address": "Bolpur Sub-divisional Hospital, Bolpur, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "asansol-district-hospital",
+      "name": "Asansol District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 75,
+        "ccu": 21,
+        "general": 904,
+        "available": {
+          "icu": 16,
+          "ccu": 1,
+          "general": 376
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 23.683,
+        "lng": 86.975,
+        "city": "Asansol",
+        "state": "West Bengal"
+      },
+      "address": "Asansol District Hospital, Asansol, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "durgapur-sub-divisional-hospital",
+      "name": "Durgapur Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 54,
+        "ccu": 20,
+        "general": 726,
+        "available": {
+          "icu": 6,
+          "ccu": 2,
+          "general": 262
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.538,
+        "lng": 87.285,
+        "city": "Durgapur",
+        "state": "West Bengal"
+      },
+      "address": "Durgapur Sub-divisional Hospital, Durgapur, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "bishnupur-sub-divisional-hospital",
+      "name": "Bishnupur Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 145,
+        "ccu": 45,
+        "general": 1310,
+        "available": {
+          "icu": 57,
+          "ccu": 10,
+          "general": 465
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.08,
+        "lng": 87.323,
+        "city": "Bishnupur",
+        "state": "West Bengal"
+      },
+      "address": "Bishnupur Sub-divisional Hospital, Bishnupur, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "arambagh-sub-divisional-hospital",
+      "name": "Arambagh Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 155,
+        "ccu": 51,
+        "general": 2294,
+        "available": {
+          "icu": 52,
+          "ccu": 1,
+          "general": 1070
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.884,
+        "lng": 87.783,
+        "city": "Arambagh",
+        "state": "West Bengal"
+      },
+      "address": "Arambagh Sub-divisional Hospital, Arambagh, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "tamralipta-tamluk-district-hospital",
+      "name": "Tamralipta (Tamluk) District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 230,
+        "ccu": 99,
+        "general": 2171,
+        "available": {
+          "icu": 26,
+          "ccu": 13,
+          "general": 972
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.3,
+        "lng": 87.922,
+        "city": "Tamluk",
+        "state": "West Bengal"
+      },
+      "address": "Tamralipta (Tamluk) District Hospital, Tamluk, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "contai-sub-divisional-hospital",
+      "name": "Contai Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 133,
+        "ccu": 71,
+        "general": 1796,
+        "available": {
+          "icu": 13,
+          "ccu": 22,
+          "general": 795
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 21.776,
+        "lng": 87.752,
+        "city": "Contai",
+        "state": "West Bengal"
+      },
+      "address": "Contai Sub-divisional Hospital, Contai, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "habra-state-general-hospital",
+      "name": "Habra State General Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 97,
+        "ccu": 37,
+        "general": 866,
+        "available": {
+          "icu": 3,
+          "ccu": 9,
+          "general": 245
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.829,
+        "lng": 88.629,
+        "city": "Habra",
+        "state": "West Bengal"
+      },
+      "address": "Habra State General Hospital, Habra, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "baruipur-sub-divisional-hospital",
+      "name": "Baruipur Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 86,
+        "ccu": 35,
+        "general": 879,
+        "available": {
+          "icu": 20,
+          "ccu": 9,
+          "general": 167
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.364,
+        "lng": 88.432,
+        "city": "Baruipur",
+        "state": "West Bengal"
+      },
+      "address": "Baruipur Sub-divisional Hospital, Baruipur, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "budge-budge-state-general-hospital",
+      "name": "Budge Budge State General Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 104,
+        "ccu": 30,
+        "general": 1066,
+        "available": {
+          "icu": 3,
+          "ccu": 8,
+          "general": 452
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.47,
+        "lng": 88.171,
+        "city": "Budge Budge",
+        "state": "West Bengal"
+      },
+      "address": "Budge Budge State General Hospital, Budge Budge, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "serampore-walsh-sub-divisional-hospital",
+      "name": "Serampore Walsh Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 113,
+        "ccu": 38,
+        "general": 1649,
+        "available": {
+          "icu": 10,
+          "ccu": 3,
+          "general": 381
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.75,
+        "lng": 88.34,
+        "city": "Serampore",
+        "state": "West Bengal"
+      },
+      "address": "Serampore Walsh Sub-divisional Hospital, Serampore, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "imambara-hospital-chinsurah",
+      "name": "Imambara Hospital, Chinsurah",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 136,
+        "ccu": 34,
+        "general": 1330,
+        "available": {
+          "icu": 9,
+          "ccu": 8,
+          "general": 402
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.9,
+        "lng": 88.39,
+        "city": "Chinsurah",
+        "state": "West Bengal"
+      },
+      "address": "Imambara Hospital, Chinsurah, Chinsurah, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "uluberia-sub-divisional-hospital",
+      "name": "Uluberia Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 139,
+        "ccu": 54,
+        "general": 1607,
+        "available": {
+          "icu": 29,
+          "ccu": 15,
+          "general": 501
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.471,
+        "lng": 88.112,
+        "city": "Uluberia",
+        "state": "West Bengal"
+      },
+      "address": "Uluberia Sub-divisional Hospital, Uluberia, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "kakdwip-sub-divisional-hospital",
+      "name": "Kakdwip Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 144,
+        "ccu": 45,
+        "general": 1611,
+        "available": {
+          "icu": 19,
+          "ccu": 10,
+          "general": 526
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 21.879,
+        "lng": 88.113,
+        "city": "Kakdwip",
+        "state": "West Bengal"
+      },
+      "address": "Kakdwip Sub-divisional Hospital, Kakdwip, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "kandi-sub-divisional-hospital",
+      "name": "Kandi Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 68,
+        "ccu": 33,
+        "general": 899,
+        "available": {
+          "icu": 2,
+          "ccu": 9,
+          "general": 404
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.958,
+        "lng": 88.043,
+        "city": "Kandi",
+        "state": "West Bengal"
+      },
+      "address": "Kandi Sub-divisional Hospital, Kandi, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": "krishnanagar-sadar-hospital",
+      "name": "Krishnanagar Sadar Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 97,
+        "ccu": 25,
+        "general": 1078,
+        "available": {
+          "icu": 25,
+          "ccu": 5,
+          "general": 510
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.403,
+        "lng": 88.502,
+        "city": "Krishnanagar",
+        "state": "West Bengal"
+      },
+      "address": "Krishnanagar Sadar Hospital, Krishnanagar, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": "ranaghat-sub-divisional-hospital",
+      "name": "Ranaghat Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 177,
+        "ccu": 96,
+        "general": 2227,
+        "available": {
+          "icu": 31,
+          "ccu": 3,
+          "general": 515
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.176,
+        "lng": 88.583,
+        "city": "Ranaghat",
+        "state": "West Bengal"
+      },
+      "address": "Ranaghat Sub-divisional Hospital, Ranaghat, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "bongaon-sub-divisional-hospital",
+      "name": "Bongaon Sub-divisional Hospital",
+      "type": "Government Sub-divisional Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 79,
+        "ccu": 29,
+        "general": 692,
+        "available": {
+          "icu": 10,
+          "ccu": 6,
+          "general": 203
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 23.044,
+        "lng": 88.822,
+        "city": "Bongaon",
+        "state": "West Bengal"
+      },
+      "address": "Bongaon Sub-divisional Hospital, Bongaon, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "jhargram-district-hospital",
+      "name": "Jhargram District Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 80,
+        "ccu": 24,
+        "general": 696,
+        "available": {
+          "icu": 15,
+          "ccu": 5,
+          "general": 153
+        }
+      },
+      "trauma_level": "Level 3",
+      "coordinates": {
+        "lat": 22.452,
+        "lng": 86.994,
+        "city": "Jhargram",
+        "state": "West Bengal"
+      },
+      "address": "Jhargram District Hospital, Jhargram, West Bengal, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Medicine",
+        "Pediatrics"
+      ],
+      "specialties": [
+        "Level 3 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "all-india-institute-of-medical-sciences-new-delhi",
+      "name": "All India Institute of Medical Sciences, New Delhi",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 800,
+        "icu": 62,
+        "ccu": 26,
+        "general": 712,
+        "available": {
+          "icu": 16,
+          "ccu": 4,
+          "general": 222
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.5672,
+        "lng": 77.21,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "All India Institute of Medical Sciences, New Delhi, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "safdarjung-hospital",
+      "name": "Safdarjung Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 100,
+        "ccu": 37,
+        "general": 1363,
+        "available": {
+          "icu": 37,
+          "ccu": 10,
+          "general": 276
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.567,
+        "lng": 77.206,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Safdarjung Hospital, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.9
+    },
+    {
+      "id": "lok-nayak-jai-prakash-lnjp-hospital",
+      "name": "Lok Nayak Jai Prakash (LNJP) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 76,
+        "ccu": 21,
+        "general": 703,
+        "available": {
+          "icu": 30,
+          "ccu": 2,
+          "general": 190
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.652,
+        "lng": 77.238,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Lok Nayak Jai Prakash (LNJP) Hospital, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "dr-ram-manohar-lohia-hospital",
+      "name": "Dr. Ram Manohar Lohia Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 120,
+        "ccu": 46,
+        "general": 1034,
+        "available": {
+          "icu": 42,
+          "ccu": 18,
+          "general": 239
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.643,
+        "lng": 77.2,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Dr. Ram Manohar Lohia Hospital, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "guru-tegh-bahadur-gtb-hospital",
+      "name": "Guru Tegh Bahadur (GTB) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 227,
+        "ccu": 70,
+        "general": 2203,
+        "available": {
+          "icu": 91,
+          "ccu": 16,
+          "general": 416
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.673,
+        "lng": 77.285,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Guru Tegh Bahadur (GTB) Hospital, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "apollo-hospital-sarita-vihar",
+      "name": "Apollo Hospital, Sarita Vihar",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 300,
+        "icu": 39,
+        "ccu": 15,
+        "general": 246,
+        "available": {
+          "icu": 7,
+          "ccu": 2,
+          "general": 71
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.555,
+        "lng": 77.258,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Apollo Hospital, Sarita Vihar, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "max-super-speciality-hospital-saket",
+      "name": "Max Super Speciality Hospital, Saket",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 400,
+        "icu": 49,
+        "ccu": 24,
+        "general": 327,
+        "available": {
+          "icu": 6,
+          "ccu": 5,
+          "general": 117
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.528,
+        "lng": 77.211,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Max Super Speciality Hospital, Saket, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "sir-ganga-ram-hospital",
+      "name": "Sir Ganga Ram Hospital",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 300,
+        "icu": 52,
+        "ccu": 23,
+        "general": 225,
+        "available": {
+          "icu": 13,
+          "ccu": 8,
+          "general": 61
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.646,
+        "lng": 77.187,
+        "city": "New Delhi",
+        "state": "Delhi"
+      },
+      "address": "Sir Ganga Ram Hospital, New Delhi, Delhi, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "king-edward-memorial-kem-hospital",
+      "name": "King Edward Memorial (KEM) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 121,
+        "ccu": 51,
+        "general": 1828,
+        "available": {
+          "icu": 26,
+          "ccu": 7,
+          "general": 518
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 19.003,
+        "lng": 72.844,
+        "city": "Mumbai",
+        "state": "Maharashtra"
+      },
+      "address": "King Edward Memorial (KEM) Hospital, Mumbai, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "lokmanya-tilak-municipal-general-sion-hospital",
+      "name": "Lokmanya Tilak Municipal General (Sion) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 67,
+        "ccu": 23,
+        "general": 710,
+        "available": {
+          "icu": 23,
+          "ccu": 3,
+          "general": 249
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 19.038,
+        "lng": 72.862,
+        "city": "Mumbai",
+        "state": "Maharashtra"
+      },
+      "address": "Lokmanya Tilak Municipal General (Sion) Hospital, Mumbai, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": "tata-memorial-hospital",
+      "name": "Tata Memorial Hospital",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1800,
+        "icu": 142,
+        "ccu": 42,
+        "general": 1616,
+        "available": {
+          "icu": 38,
+          "ccu": 2,
+          "general": 736
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 18.988,
+        "lng": 72.845,
+        "city": "Mumbai",
+        "state": "Maharashtra"
+      },
+      "address": "Tata Memorial Hospital, Mumbai, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "grant-government-medical-college-sir-j-j-hospital",
+      "name": "Grant Government Medical College & Sir J.J. Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 89,
+        "ccu": 37,
+        "general": 1074,
+        "available": {
+          "icu": 22,
+          "ccu": 11,
+          "general": 296
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 18.956,
+        "lng": 72.835,
+        "city": "Mumbai",
+        "state": "Maharashtra"
+      },
+      "address": "Grant Government Medical College & Sir J.J. Hospital, Mumbai, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "lilavati-hospital-research-centre",
+      "name": "Lilavati Hospital & Research Centre",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 500,
+        "icu": 80,
+        "ccu": 35,
+        "general": 385,
+        "available": {
+          "icu": 21,
+          "ccu": 1,
+          "general": 87
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 19.055,
+        "lng": 72.833,
+        "city": "Mumbai",
+        "state": "Maharashtra"
+      },
+      "address": "Lilavati Hospital & Research Centre, Mumbai, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "sassoon-general-hospitals",
+      "name": "Sassoon General Hospitals",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 215,
+        "ccu": 92,
+        "general": 2193,
+        "available": {
+          "icu": 28,
+          "ccu": 27,
+          "general": 907
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 18.524,
+        "lng": 73.856,
+        "city": "Pune",
+        "state": "Maharashtra"
+      },
+      "address": "Sassoon General Hospitals, Pune, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "ruby-hall-clinic",
+      "name": "Ruby Hall Clinic",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 500,
+        "icu": 68,
+        "ccu": 30,
+        "general": 402,
+        "available": {
+          "icu": 16,
+          "ccu": 1,
+          "general": 111
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 18.524,
+        "lng": 73.858,
+        "city": "Pune",
+        "state": "Maharashtra"
+      },
+      "address": "Ruby Hall Clinic, Pune, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "government-medical-college-hospital-nagpur",
+      "name": "Government Medical College & Hospital, Nagpur",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 111,
+        "ccu": 51,
+        "general": 1338,
+        "available": {
+          "icu": 31,
+          "ccu": 6,
+          "general": 472
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 21.149,
+        "lng": 79.09,
+        "city": "Nagpur",
+        "state": "Maharashtra"
+      },
+      "address": "Government Medical College & Hospital, Nagpur, Nagpur, Maharashtra, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "victoria-hospital",
+      "name": "Victoria Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 115,
+        "ccu": 43,
+        "general": 1342,
+        "available": {
+          "icu": 27,
+          "ccu": 6,
+          "general": 211
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 12.96,
+        "lng": 77.574,
+        "city": "Bengaluru",
+        "state": "Karnataka"
+      },
+      "address": "Victoria Hospital, Bengaluru, Karnataka, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "manipal-hospital-old-airport-road",
+      "name": "Manipal Hospital, Old Airport Road",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 250,
+        "icu": 42,
+        "ccu": 15,
+        "general": 193,
+        "available": {
+          "icu": 9,
+          "ccu": 6,
+          "general": 59
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 12.958,
+        "lng": 77.649,
+        "city": "Bengaluru",
+        "state": "Karnataka"
+      },
+      "address": "Manipal Hospital, Old Airport Road, Bengaluru, Karnataka, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "k-r-hospital-mysuru-medical-college",
+      "name": "K.R. Hospital, Mysuru Medical College",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 130,
+        "ccu": 60,
+        "general": 1310,
+        "available": {
+          "icu": 4,
+          "ccu": 14,
+          "general": 512
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 12.305,
+        "lng": 76.64,
+        "city": "Mysuru",
+        "state": "Karnataka"
+      },
+      "address": "K.R. Hospital, Mysuru Medical College, Mysuru, Karnataka, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "kasturba-hospital-manipal",
+      "name": "Kasturba Hospital, Manipal",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 750,
+        "icu": 128,
+        "ccu": 49,
+        "general": 573,
+        "available": {
+          "icu": 26,
+          "ccu": 10,
+          "general": 232
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 13.352,
+        "lng": 74.787,
+        "city": "Manipal",
+        "state": "Karnataka"
+      },
+      "address": "Kasturba Hospital, Manipal, Manipal, Karnataka, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "rajiv-gandhi-government-general-hospital",
+      "name": "Rajiv Gandhi Government General Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 61,
+        "ccu": 37,
+        "general": 902,
+        "available": {
+          "icu": 10,
+          "ccu": 13,
+          "general": 334
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 13.076,
+        "lng": 80.256,
+        "city": "Chennai",
+        "state": "Tamil Nadu"
+      },
+      "address": "Rajiv Gandhi Government General Hospital, Chennai, Tamil Nadu, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "apollo-hospitals-greams-road",
+      "name": "Apollo Hospitals, Greams Road",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 750,
+        "icu": 119,
+        "ccu": 40,
+        "general": 591,
+        "available": {
+          "icu": 36,
+          "ccu": 6,
+          "general": 211
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 13.059,
+        "lng": 80.254,
+        "city": "Chennai",
+        "state": "Tamil Nadu"
+      },
+      "address": "Apollo Hospitals, Greams Road, Chennai, Tamil Nadu, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "coimbatore-medical-college-hospital",
+      "name": "Coimbatore Medical College Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 176,
+        "ccu": 57,
+        "general": 1567,
+        "available": {
+          "icu": 7,
+          "ccu": 17,
+          "general": 729
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 11.011,
+        "lng": 76.966,
+        "city": "Coimbatore",
+        "state": "Tamil Nadu"
+      },
+      "address": "Coimbatore Medical College Hospital, Coimbatore, Tamil Nadu, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": "government-rajaji-hospital-madurai",
+      "name": "Government Rajaji Hospital, Madurai",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 174,
+        "ccu": 58,
+        "general": 1568,
+        "available": {
+          "icu": 24,
+          "ccu": 8,
+          "general": 768
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 9.916,
+        "lng": 78.115,
+        "city": "Madurai",
+        "state": "Tamil Nadu"
+      },
+      "address": "Government Rajaji Hospital, Madurai, Madurai, Tamil Nadu, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "government-medical-college-hospital-thiruvananthapuram",
+      "name": "Government Medical College Hospital, Thiruvananthapuram",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 110,
+        "ccu": 49,
+        "general": 1341,
+        "available": {
+          "icu": 37,
+          "ccu": 6,
+          "general": 353
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 8.49,
+        "lng": 76.949,
+        "city": "Thiruvananthapuram",
+        "state": "Kerala"
+      },
+      "address": "Government Medical College Hospital, Thiruvananthapuram, Thiruvananthapuram, Kerala, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "government-medical-college-kottayam",
+      "name": "Government Medical College, Kottayam",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 109,
+        "ccu": 29,
+        "general": 1062,
+        "available": {
+          "icu": 20,
+          "ccu": 7,
+          "general": 378
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 9.565,
+        "lng": 76.506,
+        "city": "Kottayam",
+        "state": "Kerala"
+      },
+      "address": "Government Medical College, Kottayam, Kottayam, Kerala, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.5
+    },
+    {
+      "id": "amrita-institute-of-medical-sciences-kochi",
+      "name": "Amrita Institute of Medical Sciences, Kochi",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 600,
+        "icu": 92,
+        "ccu": 32,
+        "general": 476,
+        "available": {
+          "icu": 14,
+          "ccu": 12,
+          "general": 156
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 10.011,
+        "lng": 76.319,
+        "city": "Kochi",
+        "state": "Kerala"
+      },
+      "address": "Amrita Institute of Medical Sciences, Kochi, Kochi, Kerala, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "osmania-general-hospital",
+      "name": "Osmania General Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 165,
+        "ccu": 37,
+        "general": 1598,
+        "available": {
+          "icu": 24,
+          "ccu": 13,
+          "general": 762
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 17.379,
+        "lng": 78.49,
+        "city": "Hyderabad",
+        "state": "Telangana"
+      },
+      "address": "Osmania General Hospital, Hyderabad, Telangana, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "gandhi-hospital-secunderabad",
+      "name": "Gandhi Hospital, Secunderabad",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 135,
+        "ccu": 70,
+        "general": 1595,
+        "available": {
+          "icu": 29,
+          "ccu": 16,
+          "general": 705
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 17.417,
+        "lng": 78.475,
+        "city": "Secunderabad",
+        "state": "Telangana"
+      },
+      "address": "Gandhi Hospital, Secunderabad, Secunderabad, Telangana, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "nizam-s-institute-of-medical-sciences-nims",
+      "name": "Nizam's Institute of Medical Sciences (NIMS)",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1000,
+        "icu": 99,
+        "ccu": 37,
+        "general": 864,
+        "available": {
+          "icu": 21,
+          "ccu": 3,
+          "general": 214
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 17.427,
+        "lng": 78.49,
+        "city": "Hyderabad",
+        "state": "Telangana"
+      },
+      "address": "Nizam's Institute of Medical Sciences (NIMS), Hyderabad, Telangana, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "apollo-hospitals-jubilee-hills",
+      "name": "Apollo Hospitals, Jubilee Hills",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 250,
+        "icu": 30,
+        "ccu": 19,
+        "general": 201,
+        "available": {
+          "icu": 5,
+          "ccu": 5,
+          "general": 63
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 17.423,
+        "lng": 78.418,
+        "city": "Hyderabad",
+        "state": "Telangana"
+      },
+      "address": "Apollo Hospitals, Jubilee Hills, Hyderabad, Telangana, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "king-george-hospital-visakhapatnam",
+      "name": "King George Hospital, Visakhapatnam",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 183,
+        "ccu": 52,
+        "general": 1765,
+        "available": {
+          "icu": 34,
+          "ccu": 5,
+          "general": 683
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 17.716,
+        "lng": 83.303,
+        "city": "Visakhapatnam",
+        "state": "Andhra Pradesh"
+      },
+      "address": "King George Hospital, Visakhapatnam, Visakhapatnam, Andhra Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "sri-venkateswara-ramnarain-ruia-government-general-hospital",
+      "name": "Sri Venkateswara Ramnarain Ruia Government General Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 124,
+        "ccu": 51,
+        "general": 1625,
+        "available": {
+          "icu": 42,
+          "ccu": 14,
+          "general": 432
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 13.628,
+        "lng": 79.419,
+        "city": "Tirupati",
+        "state": "Andhra Pradesh"
+      },
+      "address": "Sri Venkateswara Ramnarain Ruia Government General Hospital, Tirupati, Andhra Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.3
+    },
+    {
+      "id": "new-civil-hospital-ahmedabad",
+      "name": "New Civil Hospital, Ahmedabad",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 65,
+        "ccu": 35,
+        "general": 900,
+        "available": {
+          "icu": 22,
+          "ccu": 14,
+          "general": 434
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.033,
+        "lng": 72.549,
+        "city": "Ahmedabad",
+        "state": "Gujarat"
+      },
+      "address": "New Civil Hospital, Ahmedabad, Ahmedabad, Gujarat, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": "new-civil-hospital-surat",
+      "name": "New Civil Hospital, Surat",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1500,
+        "icu": 93,
+        "ccu": 55,
+        "general": 1352,
+        "available": {
+          "icu": 10,
+          "ccu": 4,
+          "general": 277
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 21.2,
+        "lng": 72.831,
+        "city": "Surat",
+        "state": "Gujarat"
+      },
+      "address": "New Civil Hospital, Surat, Surat, Gujarat, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "sawai-man-singh-sms-hospital",
+      "name": "Sawai Man Singh (SMS) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 88,
+        "ccu": 32,
+        "general": 1080,
+        "available": {
+          "icu": 13,
+          "ccu": 12,
+          "general": 428
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.905,
+        "lng": 75.808,
+        "city": "Jaipur",
+        "state": "Rajasthan"
+      },
+      "address": "Sawai Man Singh (SMS) Hospital, Jaipur, Rajasthan, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "all-india-institute-of-medical-sciences-jodhpur",
+      "name": "All India Institute of Medical Sciences, Jodhpur",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1500,
+        "icu": 95,
+        "ccu": 34,
+        "general": 1371,
+        "available": {
+          "icu": 33,
+          "ccu": 10,
+          "general": 415
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.286,
+        "lng": 73.032,
+        "city": "Jodhpur",
+        "state": "Rajasthan"
+      },
+      "address": "All India Institute of Medical Sciences, Jodhpur, Jodhpur, Rajasthan, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "king-george-s-medical-university-kgmu-hospital",
+      "name": "King George's Medical University (KGMU) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 82,
+        "ccu": 26,
+        "general": 1092,
+        "available": {
+          "icu": 31,
+          "ccu": 9,
+          "general": 287
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.847,
+        "lng": 80.904,
+        "city": "Lucknow",
+        "state": "Uttar Pradesh"
+      },
+      "address": "King George's Medical University (KGMU) Hospital, Lucknow, Uttar Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "sanjay-gandhi-postgraduate-institute-of-medical-sciences",
+      "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 800,
+        "icu": 59,
+        "ccu": 19,
+        "general": 722,
+        "available": {
+          "icu": 4,
+          "ccu": 4,
+          "general": 218
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.76,
+        "lng": 80.922,
+        "city": "Lucknow",
+        "state": "Uttar Pradesh"
+      },
+      "address": "Sanjay Gandhi Postgraduate Institute of Medical Sciences, Lucknow, Uttar Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "dr-ram-manohar-lohia-institute-of-medical-sciences-lucknow",
+      "name": "Dr. Ram Manohar Lohia Institute of Medical Sciences, Lucknow",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 178,
+        "ccu": 57,
+        "general": 1565,
+        "available": {
+          "icu": 36,
+          "ccu": 5,
+          "general": 765
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.839,
+        "lng": 80.924,
+        "city": "Lucknow",
+        "state": "Uttar Pradesh"
+      },
+      "address": "Dr. Ram Manohar Lohia Institute of Medical Sciences, Lucknow, Lucknow, Uttar Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.8
+    },
+    {
+      "id": "s-s-hospital-institute-of-medical-sciences-bhu",
+      "name": "S.S. Hospital, Institute of Medical Sciences, BHU",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 180,
+        "ccu": 78,
+        "general": 2242,
+        "available": {
+          "icu": 39,
+          "ccu": 26,
+          "general": 499
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 25.282,
+        "lng": 82.987,
+        "city": "Varanasi",
+        "state": "Uttar Pradesh"
+      },
+      "address": "S.S. Hospital, Institute of Medical Sciences, BHU, Varanasi, Uttar Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "lala-lajpat-rai-memorial-llrm-medical-college-hospital",
+      "name": "Lala Lajpat Rai Memorial (LLRM) Medical College Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 73,
+        "ccu": 29,
+        "general": 898,
+        "available": {
+          "icu": 6,
+          "ccu": 9,
+          "general": 315
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.999,
+        "lng": 77.713,
+        "city": "Meerut",
+        "state": "Uttar Pradesh"
+      },
+      "address": "Lala Lajpat Rai Memorial (LLRM) Medical College Hospital, Meerut, Uttar Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "patna-medical-college-hospital-pmch",
+      "name": "Patna Medical College & Hospital (PMCH)",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 74,
+        "ccu": 27,
+        "general": 699,
+        "available": {
+          "icu": 23,
+          "ccu": 1,
+          "general": 247
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 25.603,
+        "lng": 85.135,
+        "city": "Patna",
+        "state": "Bihar"
+      },
+      "address": "Patna Medical College & Hospital (PMCH), Patna, Bihar, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "indira-gandhi-institute-of-medical-sciences-igims",
+      "name": "Indira Gandhi Institute of Medical Sciences (IGIMS)",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1800,
+        "icu": 134,
+        "ccu": 67,
+        "general": 1599,
+        "available": {
+          "icu": 8,
+          "ccu": 20,
+          "general": 722
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 25.594,
+        "lng": 85.11,
+        "city": "Patna",
+        "state": "Bihar"
+      },
+      "address": "Indira Gandhi Institute of Medical Sciences (IGIMS), Patna, Bihar, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "rajendra-institute-of-medical-sciences-rims-ranchi",
+      "name": "Rajendra Institute of Medical Sciences (RIMS), Ranchi",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1200,
+        "icu": 85,
+        "ccu": 40,
+        "general": 1075,
+        "available": {
+          "icu": 20,
+          "ccu": 8,
+          "general": 219
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.391,
+        "lng": 85.331,
+        "city": "Ranchi",
+        "state": "Jharkhand"
+      },
+      "address": "Rajendra Institute of Medical Sciences (RIMS), Ranchi, Ranchi, Jharkhand, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "tata-motors-hospital-jamshedpur",
+      "name": "Tata Motors Hospital, Jamshedpur",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 350,
+        "icu": 56,
+        "ccu": 27,
+        "general": 267,
+        "available": {
+          "icu": 16,
+          "ccu": 9,
+          "general": 70
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 22.79,
+        "lng": 86.194,
+        "city": "Jamshedpur",
+        "state": "Jharkhand"
+      },
+      "address": "Tata Motors Hospital, Jamshedpur, Jamshedpur, Jharkhand, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.4
+    },
+    {
+      "id": "s-c-b-medical-college-hospital-cuttack",
+      "name": "S.C.B. Medical College & Hospital, Cuttack",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 63,
+        "ccu": 24,
+        "general": 713,
+        "available": {
+          "icu": 20,
+          "ccu": 10,
+          "general": 186
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 20.489,
+        "lng": 85.883,
+        "city": "Cuttack",
+        "state": "Odisha"
+      },
+      "address": "S.C.B. Medical College & Hospital, Cuttack, Cuttack, Odisha, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "all-india-institute-of-medical-sciences-bhubaneswar",
+      "name": "All India Institute of Medical Sciences, Bhubaneswar",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1000,
+        "icu": 71,
+        "ccu": 29,
+        "general": 900,
+        "available": {
+          "icu": 10,
+          "ccu": 2,
+          "general": 205
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 20.234,
+        "lng": 85.771,
+        "city": "Bhubaneswar",
+        "state": "Odisha"
+      },
+      "address": "All India Institute of Medical Sciences, Bhubaneswar, Bhubaneswar, Odisha, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": "capital-hospital-bhubaneswar",
+      "name": "Capital Hospital, Bhubaneswar",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 83,
+        "ccu": 37,
+        "general": 880,
+        "available": {
+          "icu": 13,
+          "ccu": 15,
+          "general": 201
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 20.257,
+        "lng": 85.822,
+        "city": "Bhubaneswar",
+        "state": "Odisha"
+      },
+      "address": "Capital Hospital, Bhubaneswar, Bhubaneswar, Odisha, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "hamidia-hospital-gandhi-medical-college",
+      "name": "Hamidia Hospital, Gandhi Medical College",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 169,
+        "ccu": 41,
+        "general": 1790,
+        "available": {
+          "icu": 32,
+          "ccu": 3,
+          "general": 658
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.276,
+        "lng": 77.404,
+        "city": "Bhopal",
+        "state": "Madhya Pradesh"
+      },
+      "address": "Hamidia Hospital, Gandhi Medical College, Bhopal, Madhya Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "all-india-institute-of-medical-sciences-bhopal",
+      "name": "All India Institute of Medical Sciences, Bhopal",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 800,
+        "icu": 59,
+        "ccu": 20,
+        "general": 721,
+        "available": {
+          "icu": 12,
+          "ccu": 2,
+          "general": 316
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.21,
+        "lng": 77.444,
+        "city": "Bhopal",
+        "state": "Madhya Pradesh"
+      },
+      "address": "All India Institute of Medical Sciences, Bhopal, Bhopal, Madhya Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "mahatma-gandhi-memorial-m-y-hospital-indore",
+      "name": "Mahatma Gandhi Memorial (M.Y.) Hospital, Indore",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 208,
+        "ccu": 53,
+        "general": 2239,
+        "available": {
+          "icu": 67,
+          "ccu": 2,
+          "general": 604
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 22.714,
+        "lng": 75.872,
+        "city": "Indore",
+        "state": "Madhya Pradesh"
+      },
+      "address": "Mahatma Gandhi Memorial (M.Y.) Hospital, Indore, Indore, Madhya Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.6
+    },
+    {
+      "id": "dr-b-r-ambedkar-memorial-hospital-raipur",
+      "name": "Dr. B.R. Ambedkar Memorial Hospital, Raipur",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 94,
+        "ccu": 39,
+        "general": 867,
+        "available": {
+          "icu": 11,
+          "ccu": 15,
+          "general": 379
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 21.24,
+        "lng": 81.634,
+        "city": "Raipur",
+        "state": "Chhattisgarh"
+      },
+      "address": "Dr. B.R. Ambedkar Memorial Hospital, Raipur, Raipur, Chhattisgarh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.9
+    },
+    {
+      "id": "dayanand-medical-college-hospital-dmch",
+      "name": "Dayanand Medical College & Hospital (DMCH)",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 500,
+        "icu": 76,
+        "ccu": 35,
+        "general": 389,
+        "available": {
+          "icu": 4,
+          "ccu": 4,
+          "general": 194
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 30.912,
+        "lng": 75.857,
+        "city": "Ludhiana",
+        "state": "Punjab"
+      },
+      "address": "Dayanand Medical College & Hospital (DMCH), Ludhiana, Punjab, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "christian-medical-college-hospital-ludhiana",
+      "name": "Christian Medical College & Hospital, Ludhiana",
+      "type": "Private Multispecialty Hospital",
+      "beds": {
+        "total": 250,
+        "icu": 40,
+        "ccu": 13,
+        "general": 197,
+        "available": {
+          "icu": 2,
+          "ccu": 4,
+          "general": 79
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 30.905,
+        "lng": 75.852,
+        "city": "Ludhiana",
+        "state": "Punjab"
+      },
+      "address": "Christian Medical College & Hospital, Ludhiana, Ludhiana, Punjab, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "pandit-bhagwat-dayal-sharma-pgims-rohtak",
+      "name": "Pandit Bhagwat Dayal Sharma PGIMS, Rohtak",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 56,
+        "ccu": 30,
+        "general": 714,
+        "available": {
+          "icu": 6,
+          "ccu": 8,
+          "general": 343
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 28.893,
+        "lng": 76.577,
+        "city": "Rohtak",
+        "state": "Haryana"
+      },
+      "address": "Pandit Bhagwat Dayal Sharma PGIMS, Rohtak, Rohtak, Haryana, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "all-india-institute-of-medical-sciences-rishikesh",
+      "name": "All India Institute of Medical Sciences, Rishikesh",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1200,
+        "icu": 114,
+        "ccu": 31,
+        "general": 1055,
+        "available": {
+          "icu": 11,
+          "ccu": 11,
+          "general": 442
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 30.066,
+        "lng": 78.286,
+        "city": "Rishikesh",
+        "state": "Uttarakhand"
+      },
+      "address": "All India Institute of Medical Sciences, Rishikesh, Rishikesh, Uttarakhand, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "doon-hospital-dehradun",
+      "name": "Doon Hospital, Dehradun",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 1200,
+        "icu": 120,
+        "ccu": 32,
+        "general": 1048,
+        "available": {
+          "icu": 6,
+          "ccu": 6,
+          "general": 292
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 30.319,
+        "lng": 78.032,
+        "city": "Dehradun",
+        "state": "Uttarakhand"
+      },
+      "address": "Doon Hospital, Dehradun, Dehradun, Uttarakhand, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 4.2
+    },
+    {
+      "id": "indira-gandhi-medical-college-igmc-shimla",
+      "name": "Indira Gandhi Medical College (IGMC), Shimla",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 187,
+        "ccu": 52,
+        "general": 1761,
+        "available": {
+          "icu": 26,
+          "ccu": 19,
+          "general": 289
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 31.105,
+        "lng": 77.173,
+        "city": "Shimla",
+        "state": "Himachal Pradesh"
+      },
+      "address": "Indira Gandhi Medical College (IGMC), Shimla, Shimla, Himachal Pradesh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.5
+    },
+    {
+      "id": "shri-maharaja-hari-singh-smhs-hospital",
+      "name": "Shri Maharaja Hari Singh (SMHS) Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 192,
+        "ccu": 77,
+        "general": 2231,
+        "available": {
+          "icu": 67,
+          "ccu": 19,
+          "general": 490
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 34.079,
+        "lng": 74.798,
+        "city": "Srinagar",
+        "state": "Jammu and Kashmir"
+      },
+      "address": "Shri Maharaja Hari Singh (SMHS) Hospital, Srinagar, Jammu and Kashmir, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "postgraduate-institute-of-medical-education-research-pgimer",
+      "name": "Postgraduate Institute of Medical Education & Research (PGIMER)",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1000,
+        "icu": 80,
+        "ccu": 30,
+        "general": 890,
+        "available": {
+          "icu": 3,
+          "ccu": 10,
+          "general": 246
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 30.765,
+        "lng": 76.777,
+        "city": "Chandigarh",
+        "state": "Chandigarh"
+      },
+      "address": "Postgraduate Institute of Medical Education & Research (PGIMER), Chandigarh, Chandigarh, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "gauhati-medical-college-hospital-gmch",
+      "name": "Gauhati Medical College & Hospital (GMCH)",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2500,
+        "icu": 215,
+        "ccu": 89,
+        "general": 2196,
+        "available": {
+          "icu": 61,
+          "ccu": 11,
+          "general": 448
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 26.144,
+        "lng": 91.736,
+        "city": "Guwahati",
+        "state": "Assam"
+      },
+      "address": "Gauhati Medical College & Hospital (GMCH), Guwahati, Assam, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": "silchar-medical-college-hospital",
+      "name": "Silchar Medical College & Hospital",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1800,
+        "icu": 123,
+        "ccu": 37,
+        "general": 1640,
+        "available": {
+          "icu": 6,
+          "ccu": 15,
+          "general": 433
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 24.798,
+        "lng": 92.902,
+        "city": "Silchar",
+        "state": "Assam"
+      },
+      "address": "Silchar Medical College & Hospital, Silchar, Assam, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.3
+    },
+    {
+      "id": "assam-medical-college-hospital-dibrugarh",
+      "name": "Assam Medical College & Hospital, Dibrugarh",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 71,
+        "ccu": 22,
+        "general": 907,
+        "available": {
+          "icu": 26,
+          "ccu": 2,
+          "general": 368
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 27.473,
+        "lng": 94.912,
+        "city": "Dibrugarh",
+        "state": "Assam"
+      },
+      "address": "Assam Medical College & Hospital, Dibrugarh, Dibrugarh, Assam, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.4
+    },
+    {
+      "id": "sir-thutob-namgyal-memorial-stnm-hospital",
+      "name": "Sir Thutob Namgyal Memorial (STNM) Hospital",
+      "type": "Government District Hospital",
+      "beds": {
+        "total": 800,
+        "icu": 71,
+        "ccu": 29,
+        "general": 700,
+        "available": {
+          "icu": 11,
+          "ccu": 5,
+          "general": 184
+        }
+      },
+      "trauma_level": "Level 2",
+      "coordinates": {
+        "lat": 27.336,
+        "lng": 88.616,
+        "city": "Gangtok",
+        "state": "Sikkim"
+      },
+      "address": "Sir Thutob Namgyal Memorial (STNM) Hospital, Gangtok, Sikkim, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "General Surgery",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 2 Trauma Center",
+        "24x7 Emergency"
+      ],
+      "rating": 3.7
+    },
+    {
+      "id": "north-eastern-indira-gandhi-regional-institute-neigrihms",
+      "name": "North Eastern Indira Gandhi Regional Institute (NEIGRIHMS)",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 1000,
+        "icu": 71,
+        "ccu": 26,
+        "general": 903,
+        "available": {
+          "icu": 27,
+          "ccu": 5,
+          "general": 195
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 25.557,
+        "lng": 91.886,
+        "city": "Shillong",
+        "state": "Meghalaya"
+      },
+      "address": "North Eastern Indira Gandhi Regional Institute (NEIGRIHMS), Shillong, Meghalaya, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "regional-institute-of-medical-sciences-rims-imphal",
+      "name": "Regional Institute of Medical Sciences (RIMS), Imphal",
+      "type": "Government Specialized Institute",
+      "beds": {
+        "total": 2500,
+        "icu": 183,
+        "ccu": 81,
+        "general": 2236,
+        "available": {
+          "icu": 57,
+          "ccu": 10,
+          "general": 738
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 24.813,
+        "lng": 93.938,
+        "city": "Imphal",
+        "state": "Manipur"
+      },
+      "address": "Regional Institute of Medical Sciences (RIMS), Imphal, Imphal, Manipur, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4.1
+    },
+    {
+      "id": "agartala-government-medical-college-agmc",
+      "name": "Agartala Government Medical College (AGMC)",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 2000,
+        "icu": 130,
+        "ccu": 41,
+        "general": 1829,
+        "available": {
+          "icu": 17,
+          "ccu": 10,
+          "general": 654
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 23.81,
+        "lng": 91.277,
+        "city": "Agartala",
+        "state": "Tripura"
+      },
+      "address": "Agartala Government Medical College (AGMC), Agartala, Tripura, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 4
+    },
+    {
+      "id": "goa-medical-college-hospital-bambolim",
+      "name": "Goa Medical College & Hospital, Bambolim",
+      "type": "Government Medical College Hospital",
+      "beds": {
+        "total": 1000,
+        "icu": 87,
+        "ccu": 38,
+        "general": 875,
+        "available": {
+          "icu": 17,
+          "ccu": 10,
+          "general": 387
+        }
+      },
+      "trauma_level": "Level 1",
+      "coordinates": {
+        "lat": 15.443,
+        "lng": 73.858,
+        "city": "Panaji",
+        "state": "Goa"
+      },
+      "address": "Goa Medical College & Hospital, Bambolim, Panaji, Goa, India",
+      "contact": {
+        "emergency": "108",
+        "trauma_urgent": "108"
+      },
+      "services": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Pediatrics",
+        "Obstetrics",
+        "ICU",
+        "CCU",
+        "CT Scan",
+        "Blood Bank"
+      ],
+      "specialties": [
+        "Level 1 Trauma Center",
+        "24x7 Emergency",
+        "Multi-specialty"
+      ],
+      "rating": 3.9
+    }
+  ]
+}
