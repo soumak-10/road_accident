@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', async function() {
     let selectedSpecialty = null;
     let activeCompareCard = null;
     let comparisonPanel = null;
+    let comparisonCloseBtn = null;
     let map;
     let hospitalMarkers = [];
 
@@ -445,6 +446,10 @@ document.addEventListener('DOMContentLoaded', async function() {
                         comparisonPanel.remove();
                         comparisonPanel = null;
                     }
+                    if (comparisonCloseBtn) {
+                        comparisonCloseBtn.remove();
+                        comparisonCloseBtn = null;
+                    }
                     activeCompareCard = null;
                     return;
                 }
@@ -489,7 +494,12 @@ document.addEventListener('DOMContentLoaded', async function() {
                         comparisonPanel.remove();
                         comparisonPanel = null;
                         activeCompareCard = null;
+                        if (comparisonCloseBtn) {
+                            comparisonCloseBtn.remove();
+                            comparisonCloseBtn = null;
+                        }
                     });
+                    comparisonCloseBtn = closeBtn;
                     document.body.insertBefore(closeBtn, comparisonPanel);
                 }
 
@@ -503,23 +513,24 @@ document.addEventListener('DOMContentLoaded', async function() {
                 const compareTraumaLevelClass = compareHospital.trauma_level.replace('Level ', 'trauma-level-');
 
                 comparisonPanel.innerHTML = `
-                    <div style="padding: 12px 16px; border-bottom: 1px solid var(--panel-border); display: flex; justify-content: space-between; align-items: center;">
+                    <div style="padding: 12px 16px; border-bottom: 1px solid var(--panel-border);">
                         <h3 style="margin: 0; font-size: 13px;">Hospital Comparison</h3>
-                        <button style="background: none; border: none; color: var(--text-muted); font-size: 14px; cursor: pointer;">×</button>
                     </div>
                     <div style="padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
                         <div>
                             <strong style="font-size: 12px; color: var(--text-muted); display: block;">${hospital.name}</strong>
                             <p style="font-size: 14px; font-weight: bold; color: var(--accent); margin: 4px 0;">${hospital.trauma_level}</p>
                             <div style="display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap;">
-                                <span style="width: 10px; height: 10px; background: #c1121f; border-radius: 50%; flex-shrink: 0;" title="Trauma Level 1"></span> L1
+                                <span style="width: 10px; height: 10px; background: ${hospital.trauma_level.includes('Level 1') ? '#c1121f' : '#6b7280'}; border-radius: 50%; flex-shrink: 0;" title="${hospital.trauma_level}"></span>
+                                ${hospital.trauma_level}
                             </div>
                         </div>
                         <div>
                             <strong style="font-size: 12px; color: var(--text-muted); display: block;">${compareHospital.name}</strong>
                             <p style="font-size: 14px; font-weight: bold; color: var(--accent); margin: 4px 0;">${compareHospital.trauma_level}</p>
                             <div style="display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap;">
-                                <span style="width: 10px; height: 10px; background: #f77f00; border-radius: 50%; flex-shrink: 0;" title="Trauma Level 2"></span> L2
+                                <span style="width: 10px; height: 10px; background: ${compareHospital.trauma_level.includes('Level 1') ? '#c1121f' : '#6b7280'}; border-radius: 50%; flex-shrink: 0;" title="${compareHospital.trauma_level}"></span>
+                                ${compareHospital.trauma_level}
                             </div>
                         </div>
                     </div>
