@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate expanded Indian hospital data for Golden Hour Router."""
+"""Generate expanded Indian hospital data for CrashToCare."""
 
 import json
 import random
@@ -193,7 +193,7 @@ def main():
 
     data = {
         "metadata": {
-            "name": "India Golden Hour Hospital Directory",
+            "name": "India CrashToCare Hospital Directory",
             "updated": "2026-12-17",
             "total_hospitals": len(hospitals),
             "emergency_number": "108",

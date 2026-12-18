@@ -1,4 +1,4 @@
-# Golden Hour Router
+# CrashToCare
 
 Emergency hospital routing web application for All-India trauma center discovery. Built for the "golden hour" — the critical first 60 minutes after traumatic injury when prompt medical intervention dramatically improves survival rates.
 
@@ -13,6 +13,11 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **Results Panel** — Sorted by distance, shows ICU/CCU/General bed counts, distance, and ETA
 - **Accident Heatmap** — Visualizes accident clusters across India (60 accidents, 5 clusters)
 - **Rescue Mesh** — Peer-to-peer WebRTC network for SOS relay (sendMeshSOS, getMeshPeerCount)
+
+### CrashToCare Brand
+- **Crash Detection** — 4.2g accelerometer threshold + GPS speed monitoring (50Hz)
+- **Detection Modes**: 'car' (auto SOS after 60s) / 'phone' (manual SOS button)
+- **Emergency Sequence** — 60s countdown with beeps every 10s, fake dialing UI, SMS popup
 
 ### Hospital Data (137 entries)
 - **28 States/UTs** covered across India
@@ -42,6 +47,15 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **Emergency Dialing Sequence** — 30-second countdown → fake dialing window → SMS sent popup → emergency response (60s post-impact countdown)
 - **Settings Modal** — Auto-closes immediately on crash simulation click
 
+### CrashToCare Emergency Features
+- **Impact Detection** — 3-second accelerometer threshold (4.2g+) triggers crash simulation
+- **30-second post-impact countdown** — Visible timer in sensors overlay with MM:SS format
+- **Centered crash alert overlay** — Full-screen modal with 60-second countdown
+- **Fake emergency dialing window** — "Dialing 108..." UI with progress bar for 3 seconds
+- **SMS sent popup** — "SMS sent to your emergency contact number." message after 3 seconds
+- **Emergency response** — `initiateEmergencyResponse()` called after 8 seconds total
+- **Settings auto-close** — Modal and dropdown close immediately on crash simulation click
+
 ### Favorites & Comparison
 - **Star Icon Favorite** — Click ★/☆ in result cards to save hospitals (persisted in `localStorage` under `golden-hour-favorites`)
 - **Compare Hospitals** — Side-by-side comparison panel for two hospitals
@@ -64,7 +78,7 @@ npx serve -l 3000
 ## Project Structure
 
 ```
-golden-hour-router/
+crashtocare/
 ├── index.html          # Main HTML entry point
 ├── app.js              # Application logic (~52 KB, DOMContentLoaded handler)
 ├── style.css           # Styling with CSS variables, grid layout
@@ -76,9 +90,9 @@ golden-hour-router/
 ## Tech Stack
 
 - **Mapping**: Leaflet 1.9.4 (unpkg CDN with SRI hashes)
-- **Geocoding**: Nominatim OpenStreetMap (User-Agent: `GoldenHourRouter/1.0`)
+- **Geocoding**: Nominatim OpenStreetMap (User-Agent: `CrashToCare/1.0`)
 - **Directions**: Google Maps URLs (no API key required)
-- **Storage**: `localStorage` for favorites (`golden-hour-favorites` array of hospital IDs)
+- **Storage**: `localStorage` for favorites (`crashtocare-favorites` array of hospital IDs)
 - **No build step** — vanilla HTML/CSS/JS, runs on any static file server
 
 ## Data Source

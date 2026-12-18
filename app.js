@@ -2832,11 +2832,11 @@ window.toggleAccidentHeatmap = toggleAccidentHeatmap;
         }
 
         const query = incidentInput.value.trim() || 'incident-location';
-        const link = `http://localhost:3000/golden-hour-router?lat=${userLocation.lat}&lng=${userLocation.lng}&q=${encodeURIComponent(query)}`;
+        const link = `${window.location.origin}?lat=${userLocation.lat}&lng=${userLocation.lng}&q=${encodeURIComponent(query)}`;
 
         // Try native Web Share API first (shows WhatsApp, etc. share sheet)
         if (navigator.share) {
-            navigator.share({ title: 'Golden Hour Router', text: 'Emergency hospital routing', url: link })
+            navigator.share({ title: 'CrashToCare', text: 'Emergency hospital routing', url: link })
                 .then(() => showNotification('Shared successfully', 'success'))
                 .catch((error) => {
                     copyToClipboard(link);
