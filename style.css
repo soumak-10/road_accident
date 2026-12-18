@@ -1184,4 +1184,7 @@ body {
 
 .sensors-overlay h3 { margin: 0 0 10px; font-size: 16px; }
 .sensor-data { margin-bottom: 5px; }
+.sensor-row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; font-size: 13px; }
+.sensor-row p { margin: 0; }
+.sensor-row p span { font-weight: 600; color: var(--accent, #ffd700); }
 

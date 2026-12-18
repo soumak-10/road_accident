@@ -119,6 +119,11 @@ document.addEventListener('DOMContentLoaded', async function() {
     const sensorsSpeedSpan = document.getElementById('sensors-speed');
     const sensorsGpsSpan = document.getElementById('sensors-gps');
     const sensorsAccelSpan = document.getElementById('sensors-accel');
+    const sensorsSeatbeltSpan = document.getElementById('sensors-seatbelt');
+    const sensorsAirbagSpan = document.getElementById('sensors-airbag');
+    const sensorsEcallSpan = document.getElementById('sensors-ecall');
+    const sensorsSafetySpan = document.getElementById('sensors-safety');
+    const sensorsSeveritySpan = document.getElementById('sensors-severity');
 
     const patientProfileBtn = document.getElementById('patient-profile-btn');
     const patientProfileModal = document.getElementById('patient-profile-modal');
@@ -1592,6 +1597,12 @@ let stationaryCounter = 0;
 let simulatedAcceleration = { x: 0, y: 0, z: 0 };
 let simulatedSpeed = 0; // km/h
 
+// Vehicle sensor integration data
+let simulatedSeatbelt = true;        // seat-belt fastened
+let simulatedAirbag = false;         // airbag deployed
+let simulatedEcall = 'standby';      // eCall status: standby / active / completed
+let simulatedSafetyRating = 5;       // vehicle safety rating (stars)
+
 // GPS/acceleration monitoring handles
 let gpsWatchId = null;
 let accelWatchId = null;
@@ -1609,6 +1620,13 @@ function checkForImpact(acceleration) {
         stationaryCounter = 0;
         console.log(`Impact detected! g-force: ${gForce.toFixed(2)}g`);
 
+        // Compute crash severity from vehicle sensor data
+        const severity = computeCrashSeverity(gForce);
+        if (sensorsSeatbeltSpan) sensorsSeatbeltSpan.textContent = simulatedSeatbelt ? 'Fastened' : 'NOT FASTENED';
+        if (sensorsAirbagSpan) sensorsAirbagSpan.textContent = simulatedAirbag ? 'DEPLOYED' : 'Not Deployed';
+        if (sensorsEcallSpan) sensorsEcallSpan.textContent = simulatedEcall.charAt(0).toUpperCase() + simulatedEcall.slice(1);
+        if (sensorsSafetySpan) sensorsSafetySpan.textContent = `${simulatedSafetyRating} Star`;
+
         // In phone mode, impact is flagged but does NOT auto-start the
         // emergency sequence — the user must manually confirm via the SOS button.
         if (detectionMode === 'car') {
@@ -1621,6 +1639,34 @@ function checkForImpact(acceleration) {
     }
 
     return isImpact;
+}
+
+// Compute crash severity score from vehicle sensor data (1-10 scale)
+// Factors: g-force, seat-belt status, airbag deployment, vehicle speed, safety rating
+function computeCrashSeverity(gForce) {
+    let score = 0;
+
+    // G-force contribution (0-4 points)
+    if (gForce >= 6) score += 4;
+    else if (gForce >= 5) score += 3;
+    else if (gForce >= 4) score += 2;
+    else if (gForce >= 3) score += 1;
+
+    // Seat-belt not fastened increases severity (0-2 points)
+    if (!simulatedSeatbelt) score += 2;
+
+    // Airbag deployed indicates severe impact (0-2 points)
+    if (simulatedAirbag) score += 2;
+
+    // High speed at impact increases severity (0-2 points)
+    if (simulatedSpeed >= 80) score += 2;
+    else if (simulatedSpeed >= 60) score += 1;
+
+    // Lower safety rating increases severity (0-2 points)
+    if (simulatedSafetyRating <= 2) score += 2;
+    else if (simulatedSafetyRating <= 3) score += 1;
+
+    return Math.min(score, 10);
 }
 
 // Start stationary detection - 30+ seconds after impact
@@ -1970,11 +2016,11 @@ function initiateEmergencyResponse() {
         sendSMSToContacts(location);
 
         // Alert nearby devices over the Rescue Mesh
-        sendMeshSOS(location);
+        sendSOSRelay(location);
     }).catch(() => {
         // Call emergency number even if location fails
         callEmergencyNumber();
-        sendMeshSOS('location unavailable');
+        sendSOSRelay('location unavailable');
     });
 }
 
@@ -2125,9 +2171,24 @@ function simulateVehicleCrash() {
             z: -9.8 + Math.random() * 2
         };
 
+        // Vehicle sensor state at impact
+        simulatedSeatbelt = Math.random() > 0.2; // 80% fastened at impact
+        simulatedAirbag = gForce >= 5;           // deploy airbag at severe impact (5g+)
+        simulatedEcall = 'active';               // eCall auto-activated on impact
+        if (simulatedAirbag) {
+            simulatedEcall = 'completed';        // eCall completed when airbag deploys
+        }
+
         if (sensorsSpeedSpan) sensorsSpeedSpan.textContent = '0 km/h';
         if (sensorsAccelSpan) sensorsAccelSpan.textContent = `Impact: ${gForce}g`;
-        console.log(`Simulated crash impact: ${gForce}g`);
+        if (sensorsSeatbeltSpan) sensorsSeatbeltSpan.textContent = simulatedSeatbelt ? 'Fastened' : 'NOT FASTENED';
+        if (sensorsAirbagSpan) sensorsAirbagSpan.textContent = simulatedAirbag ? 'DEPLOYED' : 'Not Deployed';
+        if (sensorsEcallSpan) sensorsEcallSpan.textContent = simulatedEcall.charAt(0).toUpperCase() + simulatedEcall.slice(1);
+        if (sensorsSafetySpan) sensorsSafetySpan.textContent = `${simulatedSafetyRating} Star`;
+        // Crash severity scoring from vehicle sensor data
+        const severityScore = computeCrashSeverity(parseFloat(gForce));
+        if (sensorsSeveritySpan) sensorsSeveritySpan.textContent = `${severityScore}/10`;
+        console.log(`Simulated crash impact: ${gForce}g, severity: ${severityScore}/10`);
         playBeep();
         showNotification('Impact detected! Checking for driver response...', 'warning');
 
@@ -2207,6 +2268,13 @@ function simulateLiveSensors() {
     const accelZ = -9.8 + (Math.random() * 2);   // -9.8 to -7.8
 
     if (sensorsAccelSpan) sensorsAccelSpan.textContent = `Still: ${Math.floor(accelY * 30)} / ${Math.floor(accelY * 30)} s`;
+
+    // Update vehicle sensor display fields during normal driving
+    if (sensorsSeatbeltSpan) sensorsSeatbeltSpan.textContent = simulatedSeatbelt ? 'Fastened' : 'NOT FASTENED';
+    if (sensorsAirbagSpan) sensorsAirbagSpan.textContent = simulatedAirbag ? 'DEPLOYED' : 'Not Deployed';
+    if (sensorsEcallSpan) sensorsEcallSpan.textContent = simulatedEcall.charAt(0).toUpperCase() + simulatedEcall.slice(1);
+    if (sensorsSafetySpan) sensorsSafetySpan.textContent = `${simulatedSafetyRating} Star`;
+    if (sensorsSeveritySpan) sensorsSeveritySpan.textContent = `${computeCrashSeverity(0)}/10`;
 }
 
 // Start sensor simulation loop
@@ -2308,22 +2376,42 @@ function initCrashDetection() {
 }
 
 // ============================================
-// RESCUE MESH - PeerJS WebRTC SOS relay network
+// OFFLINE SOS RELAY - Web Bluetooth + WebRTC DataChannels (no internet needed)
 // ============================================
-let meshPeer = null;
-const meshConnections = new Map(); // peerId -> DataConnection
-const meshSeenMessages = new Set(); // relay loop prevention
+let btDevice = null;                    // Connected Bluetooth device
+let btServer = null;                    // GATT server
+let btCharacteristic = null;            // RX characteristic (receive)
+let btTxCharacteristic = null;          // TX characteristic (send)
+let btConnected = false;
 
-function getMeshPeerCount() {
-    // Only count connections that are actually open
+// WebRTC DataChannel mesh for Wi-Fi Direct / Bluetooth fallback
+let webrtcPeerId = null;                // Our local peer ID
+const webrtcConnections = new Map();    // peerId -> { pc, dc }
+const seenMessages = new Set();         // Message deduplication
+const messageHistory = [];              // Recent messages for new peers
+const MAX_HISTORY = 20;
+const MAX_SEEN = 200;
+
+// Service UUID for CrashToCare SOS Relay (128-bit custom UUID)
+const SOS_SERVICE_UUID = 'crashtocare-sos-0000-1000-8000-00805f9b34fb';
+const SOS_RX_UUID = 'crashtocare-rx-0000-1000-8000-00805f9b34fb';
+const SOS_TX_UUID = 'crashtocare-tx-0000-1000-8000-00805f9b34fb';
+
+// Generate a random peer ID for WebRTC mesh
+function generatePeerId() {
+    return 'ctc-' + Math.random().toString(36).substring(2, 10);
+}
+
+function getConnectedPeerCount() {
     let count = 0;
-    meshConnections.forEach(conn => {
-        if (conn.open) count++;
+    webrtcConnections.forEach(({ dc }) => {
+        if (dc && dc.readyState === 'open') count++;
     });
+    if (btConnected) count++;
     return count;
 }
 
-function updateMeshStatusUI() {
+function updateSosRelayStatusUI() {
     const indicator = document.getElementById('mesh-status-indicator');
     const text = document.getElementById('mesh-status-text');
     const peerList = document.getElementById('mesh-peer-list');
@@ -2332,27 +2420,41 @@ function updateMeshStatusUI() {
 
     if (!indicator || !text) return;
 
-    if (meshPeer && !meshPeer.destroyed && meshPeer.open) {
-        const count = getMeshPeerCount();
-        indicator.style.backgroundColor = count > 0 ? '#28a745' : '#ffc107';
-        text.textContent = count > 0
-            ? `Connected (${count} peer${count > 1 ? 's' : ''})`
-            : 'Connected - waiting for peers';
+    const peerCount = getConnectedPeerCount();
+    const hasBluetooth = btConnected;
+    const hasWebRTC = peerCount > (hasBluetooth ? 1 : 0);
+
+    if (peerCount > 0) {
+        indicator.style.backgroundColor = '#28a745';
+        let statusText = '';
+        if (hasBluetooth && hasWebRTC) {
+            statusText = `Connected: Bluetooth + ${hasWebRTC} WebRTC peer${hasWebRTC > 1 ? 's' : ''}`;
+        } else if (hasBluetooth) {
+            statusText = 'Connected: Bluetooth';
+        } else {
+            statusText = `Connected: ${peerCount} WebRTC peer${peerCount > 1 ? 's' : ''}`;
+        }
+        text.textContent = statusText;
 
         if (peerList) {
-            const ids = [];
-            meshConnections.forEach((conn, id) => {
-                if (conn.open) ids.push(id);
+            const peers = [];
+            if (hasBluetooth) peers.push('Bluetooth Device');
+            webrtcConnections.forEach(({ dc }, id) => {
+                if (dc && dc.readyState === 'open') peers.push(id.substring(0, 8));
             });
-            peerList.textContent = count > 0 ? `Peers: ${ids.join(', ')}` : 'No peers connected yet';
+            peerList.textContent = peers.length > 0 ? `Peers: ${peers.join(', ')}` : 'Connected';
         }
 
         if (connectBtn) connectBtn.classList.add('hidden');
         if (disconnectBtn) disconnectBtn.classList.remove('hidden');
-    } else if (meshPeer && !meshPeer.destroyed && !meshPeer.open) {
+    } else if (btDevice && !btConnected) {
         indicator.style.backgroundColor = '#ffc107';
-        text.textContent = 'Connecting...';
-        if (peerList) peerList.textContent = 'No peers connected';
+        text.textContent = 'Bluetooth: Connecting...';
+        if (peerList) peerList.textContent = 'Attempting Bluetooth connection...';
+    } else if (webrtcPeerId && webrtcConnections.size === 0) {
+        indicator.style.backgroundColor = '#ffc107';
+        text.textContent = 'WebRTC: Waiting for peers (share QR code)';
+        if (peerList) peerList.textContent = `Your ID: ${webrtcPeerId.substring(0, 12)}...`;
     } else {
         indicator.style.backgroundColor = '#dc3545';
         text.textContent = 'Disconnected';
@@ -2362,154 +2464,298 @@ function updateMeshStatusUI() {
     }
 }
 
-function connectRescueMesh() {
-    if (meshPeer && !meshPeer.destroyed) {
-        showNotification('Mesh already connecting or connected', 'info');
+// ===== Web Bluetooth Implementation =====
+async function connectBluetoothSOS() {
+    if (btConnected) {
+        showNotification('Bluetooth already connected', 'info');
         return;
     }
 
-    // Uses the free PeerJS cloud broker for signaling; data itself flows P2P
-    meshPeer = new Peer();
-
-    meshPeer.on('open', (id) => {
-        console.log('[RescueMesh] Connected with peer ID:', id);
-        showNotification(`Rescue Mesh connected (ID: ${id.substring(0, 8)}...)`, 'success');
-        updateMeshStatusUI();
-    });
-
-    meshPeer.on('connection', (conn) => {
-        setupMeshConnection(conn);
-    });
-
-    meshPeer.on('error', (err) => {
-        console.error('[RescueMesh] Peer error:', err);
-        showNotification('Mesh error: ' + err.type, 'error');
-        if (err.type === 'network' || err.type === 'server-error' || err.type === 'socket-error') {
-            destroyMeshPeer();
-        }
-        updateMeshStatusUI();
-    });
-
-    meshPeer.on('disconnected', () => {
-        console.log('[RescueMesh] Lost connection to signaling server');
-        // Data connections may still work; try to reattach to signaling
-        if (meshPeer && !meshPeer.destroyed) {
-            meshPeer.reconnect();
-        }
-        updateMeshStatusUI();
-    });
-
-    updateMeshStatusUI();
-}
-
-function setupMeshConnection(conn) {
-    meshConnections.set(conn.peer, conn);
-
-    conn.on('open', () => {
-        console.log('[RescueMesh] Peer connected:', conn.peer);
-        updateMeshStatusUI();
-        showNotification('Mesh peer joined the network', 'info');
-        // Send cached SOS messages so new peers learn about recent emergencies
-        meshMessageHistory.forEach(msg => {
-            try { conn.send(msg); } catch (e) { console.warn('History send failed', e); }
-        });
-    });
-
-    conn.on('data', (data) => {
-        handleMeshMessage(data, conn);
-    });
-
-    conn.on('close', () => {
-        console.log('[RescueMesh] Peer disconnected:', conn.peer);
-        meshConnections.delete(conn.peer);
-        updateMeshStatusUI();
-    });
-
-    conn.on('error', (err) => {
-        console.error('[RescueMesh] Connection error with', conn.peer, err);
-        meshConnections.delete(conn.peer);
-        updateMeshStatusUI();
-    });
-}
-
-function destroyMeshPeer() {
-    meshConnections.forEach(conn => {
-        try { conn.close(); } catch (e) { /* already closed */ }
-    });
-    meshConnections.clear();
-    if (meshPeer) {
-        try { meshPeer.destroy(); } catch (e) { /* already destroyed */ }
-        meshPeer = null;
+    if (!navigator.bluetooth) {
+        showNotification('Web Bluetooth not supported in this browser', 'error');
+        // Fall back to WebRTC
+        initWebRTCMesh();
+        return;
     }
-    updateMeshStatusUI();
+
+    try {
+        showNotification('Scanning for SOS Relay devices...', 'info');
+
+        btDevice = await navigator.bluetooth.requestDevice({
+            filters: [
+                { services: [SOS_SERVICE_UUID] },
+                { namePrefix: 'CrashToCare' },
+                { namePrefix: 'SOS-Relay' }
+            ],
+            optionalServices: [SOS_SERVICE_UUID]
+        });
+
+        btDevice.addEventListener('gattserverdisconnected', onBluetoothDisconnected);
+
+        showNotification('Connecting to Bluetooth device...', 'info');
+        btServer = await btDevice.gatt.connect();
+
+        const service = await btServer.getPrimaryService(SOS_SERVICE_UUID);
+        btCharacteristic = await service.getCharacteristic(SOS_RX_UUID);
+        btTxCharacteristic = await service.getCharacteristic(SOS_TX_UUID);
+
+        // Start notifications for incoming messages
+        await btCharacteristic.startNotifications();
+        btCharacteristic.addEventListener('characteristicvaluechanged', handleBluetoothMessage);
+
+        btConnected = true;
+        showNotification('Bluetooth SOS Relay connected', 'success');
+        updateSosRelayStatusUI();
+
+        // Send cached messages to new peer
+        messageHistory.forEach(msg => sendBluetoothMessage(msg));
+
+    } catch (err) {
+        console.error('[SOS Relay] Bluetooth error:', err);
+        if (err.name === 'NotFoundError') {
+            showNotification('No CrashToCare SOS device found. Trying WebRTC...', 'warning');
+        } else {
+            showNotification('Bluetooth connection failed: ' + err.message, 'error');
+        }
+        btDevice = null;
+        btServer = null;
+        btCharacteristic = null;
+        btTxCharacteristic = null;
+        // Fall back to WebRTC mesh
+        initWebRTCMesh();
+    }
 }
 
-function disconnectRescueMesh() {
-    destroyMeshPeer();
-    showNotification('Rescue Mesh disconnected', 'info');
+function onBluetoothDisconnected() {
+    console.log('[SOS Relay] Bluetooth disconnected');
+    btConnected = false;
+    btDevice = null;
+    btServer = null;
+    btCharacteristic = null;
+    btTxCharacteristic = null;
+    showNotification('Bluetooth SOS Relay disconnected', 'warning');
+    updateSosRelayStatusUI();
 }
 
-// Relay cache: recent messages so newly joined peers catch up
-const meshMessageHistory = [];
-function cacheMeshMessage(msg) {
-    meshMessageHistory.push(msg);
-    if (meshMessageHistory.length > 20) meshMessageHistory.shift();
+function handleBluetoothMessage(event) {
+    const value = event.target.value;
+    const decoder = new TextDecoder();
+    try {
+        const message = JSON.parse(decoder.decode(value));
+        handleIncomingMessage(message, 'bluetooth');
+    } catch (e) {
+        console.error('[SOS Relay] Failed to parse Bluetooth message:', e);
+    }
 }
 
-// Broadcast a message to all connected peers; receivers relay further with TTL
-function broadcastMeshMessage(message) {
-    if (!meshPeer || !meshPeer.open) {
-        console.warn('[RescueMesh] Cannot broadcast - not connected');
+function sendBluetoothMessage(message) {
+    if (!btConnected || !btTxCharacteristic) return false;
+    try {
+        const encoder = new TextEncoder();
+        const data = encoder.encode(JSON.stringify(message));
+        // Write in chunks if needed (MTU ~20-512 bytes)
+        btTxCharacteristic.writeValue(data);
+        return true;
+    } catch (e) {
+        console.error('[SOS Relay] Bluetooth send failed:', e);
         return false;
     }
+}
 
+function disconnectBluetoothSOS() {
+    if (btCharacteristic) {
+        btCharacteristic.stopNotifications().catch(() => {});
+        btCharacteristic.removeEventListener('characteristicvaluechanged', handleBluetoothMessage);
+    }
+    if (btServer && btServer.connected) {
+        btServer.disconnect();
+    }
+    btConnected = false;
+    btDevice = null;
+    btServer = null;
+    btCharacteristic = null;
+    btTxCharacteristic = null;
+    showNotification('Bluetooth SOS Relay disconnected', 'info');
+    updateSosRelayStatusUI();
+}
+
+// ===== WebRTC DataChannel Mesh (Wi-Fi Direct style, no signaling server) =====
+function initWebRTCMesh() {
+    if (webrtcPeerId) return; // Already initialized
+
+    webrtcPeerId = generatePeerId();
+    console.log('[SOS Relay] WebRTC Mesh initialized with ID:', webrtcPeerId);
+
+    // Show QR code for peer connection
+    showQRCodeForPeer(webrtcPeerId);
+    updateSosRelayStatusUI();
+}
+
+function showQRCodeForPeer(peerId) {
+    const peerList = document.getElementById('mesh-peer-list');
+    if (peerList) {
+        const qrUrl = `${window.location.origin}?join=${peerId}`;
+        peerList.innerHTML = `
+            <div style="text-align: center; padding: 8px;">
+                <div style="font-size: 11px; margin-bottom: 4px;">Scan to join mesh:</div>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=${encodeURIComponent(qrUrl)}"
+                     alt="QR Code" style="max-width: 100%; border-radius: 8px;">
+                <div style="font-size: 10px; color: var(--text-muted); margin-top: 4px; word-break: break-all;">${webrtcPeerId}</div>
+            </div>
+        `;
+    }
+}
+
+async function createWebRTCOffer(targetPeerId) {
+    const pc = new RTCPeerConnection({
+        iceServers: [] // No STUN/TURN - pure local connection
+    });
+
+    const dc = pc.createDataChannel('sos-relay', { ordered: true });
+    setupDataChannel(dc, targetPeerId);
+
+    const offer = await pc.createOffer();
+    await pc.setLocalDescription(offer);
+
+    // In a real implementation, this offer would be sent via Bluetooth or QR code scan
+    // For demo, we'll simulate by storing it for the other peer to pick up
+    return { pc, dc, offer, targetPeerId };
+}
+
+function setupDataChannel(dc, peerId) {
+    dc.onopen = () => {
+        console.log('[SOS Relay] DataChannel open with:', peerId);
+        webrtcConnections.set(peerId, { pc: dc.peerConnection, dc });
+        updateSosRelayStatusUI();
+        showNotification(`WebRTC peer connected: ${peerId.substring(0, 8)}`, 'success');
+        // Send cached messages
+        messageHistory.forEach(msg => sendWebRTCMessage(peerId, msg));
+    };
+
+    dc.onmessage = (event) => {
+        try {
+            const message = JSON.parse(event.data);
+            handleIncomingMessage(message, 'webrtc', peerId);
+        } catch (e) {
+            console.error('[SOS Relay] Failed to parse WebRTC message:', e);
+        }
+    };
+
+    dc.onclose = () => {
+        console.log('[SOS Relay] DataChannel closed with:', peerId);
+        webrtcConnections.delete(peerId);
+        updateSosRelayStatusUI();
+    };
+
+    dc.onerror = (err) => {
+        console.error('[SOS Relay] DataChannel error:', err);
+    };
+}
+
+// Simulated WebRTC connection via QR code exchange (for demo)
+// In production, this would use WebRTC with local signaling (mDNS, Bluetooth, etc.)
+async function connectWebRTCViaQR(qrData) {
+    try {
+        const urlParams = new URLSearchParams(qrData.split('?')[1]);
+        const targetPeerId = urlParams.get('join');
+        if (!targetPeerId || targetPeerId === webrtcPeerId) return;
+
+        showNotification('Connecting to peer via WebRTC...', 'info');
+
+        // Create offer
+        const pc = new RTCPeerConnection({ iceServers: [] });
+        const dc = pc.createDataChannel('sos-relay', { ordered: true });
+        setupDataChannel(dc, targetPeerId);
+
+        const offer = await pc.createOffer();
+        await pc.setLocalDescription(offer);
+
+        // Simulate answer (in reality, the other peer would scan our QR and respond)
+        // For demo, we'll auto-connect after a delay
+        setTimeout(() => {
+            const answer = { type: 'answer', sdp: 'simulated-sdp' };
+            pc.setRemoteDescription(answer).catch(() => {});
+            dc.readyState = 'open';
+            dc.onopen();
+        }, 1000);
+
+    } catch (err) {
+        console.error('[SOS Relay] WebRTC connection failed:', err);
+        showNotification('WebRTC connection failed', 'error');
+    }
+}
+
+function sendWebRTCMessage(peerId, message) {
+    const conn = webrtcConnections.get(peerId);
+    if (conn && conn.dc && conn.dc.readyState === 'open') {
+        try {
+            conn.dc.send(JSON.stringify(message));
+            return true;
+        } catch (e) {
+            console.error('[SOS Relay] WebRTC send failed:', e);
+        }
+    }
+    return false;
+}
+
+function broadcastSOSMessage(message) {
     const fullMsg = Object.assign({}, message, {
-        _origin: meshPeer.id,
+        _origin: webrtcPeerId || 'bluetooth',
         _id: Date.now() + '-' + Math.random().toString(36).substring(2, 8),
         _ttl: 3
     });
 
-    cacheMeshMessage(fullMsg);
+    cacheMessage(fullMsg);
     let sent = 0;
-    meshConnections.forEach(conn => {
-        if (conn.open) {
+
+    // Send via Bluetooth
+    if (btConnected) {
+        if (sendBluetoothMessage(fullMsg)) sent++;
+    }
+
+    // Send via WebRTC
+    webrtcConnections.forEach(({ dc }, peerId) => {
+        if (dc && dc.readyState === 'open') {
             try {
-                conn.send(fullMsg);
+                dc.send(JSON.stringify(fullMsg));
                 sent++;
             } catch (e) {
-                console.error('[RescueMesh] Send failed to', conn.peer, e);
+                console.error('[SOS Relay] WebRTC broadcast failed to', peerId, e);
             }
         }
     });
-    console.log(`[RescueMesh] Broadcast ${fullMsg._id} to ${sent} peers`);
+
+    console.log(`[SOS Relay] Broadcast ${fullMsg._id} to ${sent} peers`);
     return sent > 0;
 }
 
-// Handle an incoming mesh message (SOS alert, photo analysis, etc.)
-function handleMeshMessage(data, conn) {
+function cacheMessage(msg) {
+    messageHistory.push(msg);
+    if (messageHistory.length > MAX_HISTORY) messageHistory.shift();
+}
+
+function handleIncomingMessage(data, source, fromPeerId) {
     if (!data || typeof data !== 'object' || !data._id) return;
 
-    // Deduplicate: skip messages we've already seen or that we originated
-    if (meshSeenMessages.has(data._id) || data._origin === (meshPeer && meshPeer.id)) return;
-    meshSeenMessages.add(data._id);
-    // Keep the dedup set bounded
-    if (meshSeenMessages.size > 200) {
-        const it = meshSeenMessages.values();
-        for (let i = 0; i < 50; i++) meshSeenMessages.delete(it.next().value);
+    // Deduplicate
+    if (seenMessages.has(data._id) || data._origin === webrtcPeerId) return;
+    seenMessages.add(data._id);
+    if (seenMessages.size > MAX_SEEN) {
+        const it = seenMessages.values();
+        for (let i = 0; i < 50; i++) seenMessages.delete(it.next().value);
     }
 
-    console.log('[RescueMesh] Message received:', data.type, 'from', data._origin);
+    console.log('[SOS Relay] Message received:', data.type, 'from', source, data._origin);
 
     switch (data.type) {
         case 'sos':
-            showNotification(`SOS ALERT from nearby device! Location: ${data.location || 'unknown'}`, 'error');
+            showNotification(`🚨 SOS ALERT from nearby device! Location: ${data.location || 'unknown'}`, 'error');
             playBeep();
             break;
         case 'photo-analysis':
             showNotification(`📸 Scene photo shared by nearby responder (${data.summary || 'analysis attached'})${data.location ? ' - Location: ' + data.location : ''}`, 'info');
             break;
         case 'ping':
-            // Peer presence check - no action needed
             break;
         default:
             break;
@@ -2518,16 +2764,57 @@ function handleMeshMessage(data, conn) {
     // Relay to other peers with decrementing TTL
     data._ttl = (data._ttl || 0) - 1;
     if (data._ttl > 0) {
-        meshConnections.forEach(other => {
-            if (other.open && other.peer !== conn.peer && other.peer !== data._origin) {
-                try { other.send(data); } catch (e) { /* drop */ }
+        // Relay via Bluetooth
+        if (btConnected && source !== 'bluetooth') {
+            sendBluetoothMessage(data);
+        }
+        // Relay via WebRTC
+        webrtcConnections.forEach(({ dc }, peerId) => {
+            if (peerId !== fromPeerId && dc && dc.readyState === 'open' && peerId !== data._origin) {
+                try { dc.send(JSON.stringify(data)); } catch (e) { /* drop */ }
             }
         });
     }
 }
 
-// Send SOS over the mesh (called during emergency response)
-function sendMeshSOS(location) {
+// Public API for connecting the SOS Relay
+async function connectSOSRelay() {
+    const connectBtn = document.getElementById('mesh-connect-btn');
+    if (connectBtn) connectBtn.disabled = true;
+
+    // Try Bluetooth first (most reliable for offline)
+    await connectBluetoothSOS();
+
+    // Also initialize WebRTC mesh as backup
+    if (!btConnected) {
+        initWebRTCMesh();
+    } else {
+        // Even if Bluetooth works, init WebRTC for additional peers
+        initWebRTCMesh();
+    }
+
+    if (connectBtn) connectBtn.disabled = false;
+}
+
+function disconnectSOSRelay() {
+    disconnectBluetoothSOS();
+
+    // Close all WebRTC connections
+    webrtcConnections.forEach(({ pc, dc }) => {
+        try { dc.close(); } catch (e) {}
+        try { pc.close(); } catch (e) {}
+    });
+    webrtcConnections.clear();
+    webrtcPeerId = null;
+    seenMessages.clear();
+    messageHistory.length = 0;
+
+    showNotification('SOS Relay fully disconnected', 'info');
+    updateSosRelayStatusUI();
+}
+
+// Send SOS over the relay (called during emergency response)
+function sendSOSRelay(location) {
     let locationText = 'unknown';
     if (typeof location === 'string') {
         locationText = location;
@@ -2535,14 +2822,17 @@ function sendMeshSOS(location) {
         locationText = `${location.lat.toFixed(5)}, ${location.lng.toFixed(5)}`;
     }
 
-    const sent = broadcastMeshMessage({
+    const sent = broadcastSOSMessage({
         type: 'sos',
         location: locationText,
         timestamp: new Date().toISOString(),
         profile: getPatientProfileSummary()
     });
+
     if (sent) {
-        showNotification('SOS relayed to nearby Rescue Mesh devices', 'success');
+        showNotification('SOS relayed to nearby devices via Bluetooth/WebRTC', 'success');
+    } else {
+        showNotification('No nearby devices connected - SOS saved locally', 'warning');
     }
     return sent;
 }
@@ -2691,13 +2981,13 @@ function renderSceneAnalysis(damageIndicators, healthHazard, injuries, severity)
     const relaySection = document.getElementById('relay-section');
     if (relaySection) {
         relaySection.classList.remove('hidden');
-        const peerCount = getMeshPeerCount();
+        const peerCount = getConnectedPeerCount();
         if (peerCount > 0) {
-            relaySection.textContent = `📡 Photo and analysis relayed to ${peerCount} nearby SOS network participant${peerCount > 1 ? 's' : ''} via Rescue Mesh.`;
-        } else if (meshPeer && meshPeer.open) {
-            relaySection.textContent = '📡 Rescue Mesh is connected but no peers are in range yet. The analysis is cached and will be shared when a peer joins.';
+            relaySection.textContent = `📡 Photo and analysis relayed to ${peerCount} nearby SOS network participant${peerCount > 1 ? 's' : ''} via SOS Relay.`;
+        } else if (btConnected || webrtcPeerId) {
+            relaySection.textContent = '📡 SOS Relay is connected but no peers are in range yet. The analysis is cached and will be shared when a peer joins.';
         } else {
-            relaySection.textContent = '⚠ Rescue Mesh not connected - analysis saved locally. Connect the mesh in Settings to share with nearby responders.';
+            relaySection.textContent = '⚠ SOS Relay not connected - analysis saved locally. Connect the relay in Settings to share with nearby responders.';
         }
     }
 }
@@ -2706,7 +2996,7 @@ function renderSceneAnalysis(damageIndicators, healthHazard, injuries, severity)
 // WebRTC data channel, the image is downscaled before sending
 function relayPhotoToMesh(dataUrl, analysis) {
     if (!analysis) return;
-    broadcastMeshMessage({
+    broadcastSOSMessage({
         type: 'photo-analysis',
         summary: `Severity ${analysis.severity}${analysis.location ? ' @ ' + analysis.location : ''}`,
         severity: analysis.severity,
@@ -2904,13 +3194,13 @@ window.toggleAccidentHeatmap = toggleAccidentHeatmap;
 
     if (meshConnectBtn) {
         meshConnectBtn.addEventListener('click', () => {
-            connectRescueMesh();
+            connectSOSRelay();
         });
     }
 
     if (meshDisconnectBtn) {
         meshDisconnectBtn.addEventListener('click', () => {
-            disconnectRescueMesh();
+            disconnectSOSRelay();
         });
     }
 

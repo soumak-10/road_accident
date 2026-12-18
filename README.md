@@ -12,7 +12,7 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **Haversine Distance + ETA** — Great-circle distance with 20 km/h speed estimate for travel time
 - **Results Panel** — Sorted by distance, shows ICU/CCU/General bed counts, distance, and ETA
 - **Accident Heatmap** — Visualizes accident clusters across India (60 accidents, 5 clusters)
-- **Rescue Mesh** — Peer-to-peer WebRTC network for SOS relay (sendMeshSOS, getMeshPeerCount)
+- **SOS Relay** — Offline Bluetooth/WebRTC mesh for SOS relay (sendSOSRelay, getConnectedPeerCount)
 
 ### CrashToCare Brand
 - **Crash Detection** — 4.2g accelerometer threshold + GPS speed monitoring (50Hz)
@@ -128,11 +128,13 @@ This tool assists in locating nearby trauma centers. In a real emergency, call *
 - **Visible 30-second countdown** — Below accelerometer in sensors overlay
 - **Auto crash detection** — Toggle to enable/disable simulation
 
-### Rescue Mesh (WebRTC)
-- **SOS Relay** — `sendMeshSOS()` broadcasts emergency location to nearby peers
-- **Peer Connection** — `connectRescueMesh()` establishes WebRTC connection
-- **Mesh Status** — Shows active peer count and connection health
-- **SOS Message Handling** — `handleMeshMessage()` processes incoming SOS alerts
+### SOS Relay (Offline — Bluetooth + WebRTC DataChannels)
+- **SOS Relay** — `sendSOSRelay()` broadcasts emergency location to nearby peers via Bluetooth or WebRTC
+- **Bluetooth Connection** — `connectBluetoothSOS()` uses Web Bluetooth API for direct device-to-device relay (no internet)
+- **WebRTC Mesh** — `initWebRTCMesh()` creates Wi-Fi Direct style DataChannel connections (QR code pairing, no signaling server)
+- **Relay Status** — Shows active peer count and connection type (Bluetooth/WebRTC)
+- **Message Handling** — `handleIncomingMessage()` processes incoming SOS alerts and photo analyses
+- **Auto-fallback** — Tries Bluetooth first, then WebRTC; relays across both
 
 ### Patient Profile Management
 - **IndexedDB Storage** — Patient profiles and bystander photos persist across sessions

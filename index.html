@@ -104,12 +104,27 @@
         <div id="map" class="map-container">
             <!-- Live Sensors Overlay (shown during crash simulation) -->
             <div class="sensors-overlay hidden" id="sensors-overlay">
-                <h3>LIVE SENSORS (demo)</h3>
+                <h3>VEHICLE SENSORS (demo)</h3>
                 <div class="sensor-data">
-                    <p>Speed: <span id="sensors-speed">0 km/h</span></p>
-                    <p>GPS: <span id="sensors-gps">ON</span></p>
-                    <p>Accelerometer: <span id="sensors-accel">Still: 30 / 30 s</span></p>
-                    <p id="sensors-countdown" style="color: var(--accent); font-weight: bold;"></p>
+                    <div class="sensor-row">
+                        <p>Speed: <span id="sensors-speed">0 km/h</span></p>
+                        <p>Seat Belt: <span id="sensors-seatbelt">Fastened</span></p>
+                    </div>
+                    <div class="sensor-row">
+                        <p>GPS: <span id="sensors-gps">ON</span></p>
+                        <p>Airbag: <span id="sensors-airbag">Not Deployed</span></p>
+                    </div>
+                    <div class="sensor-row">
+                        <p>Accelerometer: <span id="sensors-accel">Still: 30 / 30 s</span></p>
+                        <p>eCall: <span id="sensors-ecall">Standby</span></p>
+                    </div>
+                    <div class="sensor-row">
+                        <p>Safety Rating: <span id="sensors-safety">5 Star</span></p>
+                        <p>Crash Severity: <span id="sensors-severity">—</span></p>
+                    </div>
+                    <div class="sensor-row">
+                        <p id="sensors-countdown" style="color: var(--accent); font-weight: bold;"></p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -261,13 +276,13 @@
                         </select>
                     </div>
                     <div class="setting-item" style="border-top: 1px solid var(--panel-border); padding-top: 16px; flex-direction: column; align-items: stretch; gap: 10px;">
-                        <label style="font-weight: 600;">Rescue Mesh (SOS Relay)</label>
+                        <label style="font-weight: 600;">SOS Relay (Bluetooth + WebRTC)</label>
                         <div id="mesh-status" class="mesh-status" style="display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--panel-bg); border-radius: 6px;">
                             <span id="mesh-status-indicator" class="status-indicator" style="width: 10px; height: 10px; border-radius: 50%; background: #dc3545;"></span>
                             <span id="mesh-status-text" style="font-size: 13px; color: var(--text-muted);">Disconnected</span>
                         </div>
                         <div style="display: flex; gap: 8px;">
-                            <button id="mesh-connect-btn" class="secondary-btn" style="flex: 1;">Connect Mesh</button>
+                            <button id="mesh-connect-btn" class="secondary-btn" style="flex: 1;">Connect Relay</button>
                             <button id="mesh-disconnect-btn" class="secondary-btn" style="flex: 1; display: none;">Disconnect</button>
                         </div>
                         <div id="mesh-peer-list" style="max-height: 150px; overflow-y: auto; margin-top: 8px; font-size: 12px; color: var(--text-muted);">
@@ -395,7 +410,6 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
             integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
             crossorigin=""></script>
-    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
-    <script src="app.js?v=25"></script>
+    <script src="app.js?v=26"></script>
 </body>
 </html>
