@@ -1513,6 +1513,11 @@ document.addEventListener('DOMContentLoaded', async function() {
         });
     }
 
+    // Detection mode: 'car' (full auto) or 'phone' (manual confirmation required)
+    // Persisted so the choice survives reloads. Defaults to 'car' to preserve
+    // existing behavior for dedicated in-car units.
+    let detectionMode = localStorage.getItem('golden-hour-detection-mode') || 'car';
+
     // Detection mode select functionality
     const detectionModeSelect = document.getElementById('detection-mode-select');
     if (detectionModeSelect) {
@@ -1551,7 +1556,7 @@ document.addEventListener('DOMContentLoaded', async function() {
                     stationaryTimer = null;
                 }
                 if (confirmationCountdown) {
-                    clearInterval(countdownInterval);
+                    clearInterval(confirmationCountdown);
                     confirmationCountdown = null;
                 }
                 countdownSeconds = 60;
@@ -1578,15 +1583,8 @@ document.addEventListener('DOMContentLoaded', async function() {
 // Crash detection state
 let crashDetectionActive = false;
 let impactDetected = false;
-
-// Detection mode: 'car' (full auto) or 'phone' (manual confirmation required)
-// Persisted so the choice survives reloads. Defaults to 'car' to preserve
-// existing behavior for dedicated in-car units.
-let detectionMode = localStorage.getItem('golden-hour-detection-mode') || 'car';
 let stationaryTimer = null;
 let confirmationCountdown = null;
-let countdownInterval = null;
-let beepInterval = null;
 let countdownSeconds = 60;
 let stationaryCounter = 0;
 
@@ -1686,7 +1684,7 @@ function playBeep() {
 // Trigger the 1-minute confirmation timeout
 function triggerConfirmationTimeout() {
     if (confirmationCountdown) {
-        clearInterval(countdownInterval);
+        clearInterval(confirmationCountdown);
         confirmationCountdown = null;
     }
 
@@ -1702,23 +1700,20 @@ function triggerConfirmationTimeout() {
         // Play initial beep
         playBeep();
 
-        countdownInterval = setInterval(() => {
+        confirmationCountdown = setInterval(() => {
             countdownSeconds--;
             if (countdownDisplay) {
                 countdownDisplay.textContent = formatCountdown(countdownSeconds);
             }
 
-            // Play beep at 50, 40, 30, 20, 10 seconds remaining (every 10 seconds after initial)
-            if (countdownSeconds > 0 && countdownSeconds % 10 === 0) {
+            // Play beep at 60, 50, 40, 30, 20, 10 seconds remaining (every 10 seconds)
+            // countdownSeconds is already decremented, so check if it's at a 10-second milestone
+            if ([50, 40, 30, 20, 10].includes(countdownSeconds)) {
                 playBeep();
             }
 
             if (countdownSeconds <= 0) {
-                clearInterval(countdownInterval);
-                if (beepInterval) {
-                    clearInterval(beepInterval);
-                    beepInterval = null;
-                }
+                clearInterval(confirmationCountdown);
                 confirmationCountdown = null;
 
                 // NEW: Show fake emergency dialing window and SMS popup before initiating
@@ -1939,12 +1934,8 @@ function cancelEmergency() {
         clearInterval(stationaryTimer);
         stationaryTimer = null;
     }
-    if (beepInterval) {
-        clearInterval(beepInterval);
-        beepInterval = null;
-    }
     if (confirmationCountdown) {
-        clearInterval(countdownInterval);
+        clearInterval(confirmationCountdown);
         confirmationCountdown = null;
     }
     countdownSeconds = 60;
@@ -1966,9 +1957,7 @@ function initiateEmergencyResponse() {
         stationaryTimer = null;
     }
     if (confirmationCountdown) {
-        clearInterval(countdownInterval);
-        clearInterval(beepInterval);
-        beepInterval = null;
+        clearInterval(confirmationCountdown);
         confirmationCountdown = null;
     }
 
@@ -2108,10 +2097,6 @@ function simulateVehicleCrash() {
 
     // Reset any previous simulation state
     clearSimCrashTimers();
-    if (beepInterval) {
-        clearInterval(beepInterval);
-        beepInterval = null;
-    }
     if (stationaryTimer) {
         clearInterval(stationaryTimer);
         stationaryTimer = null;
@@ -2165,7 +2150,13 @@ function simulateVehicleCrash() {
 
         simCrashTimers.push(setTimeout(() => {
             simImpactActive = false;
-            triggerConfirmationTimeout();
+            // Only auto-trigger emergency sequence in car mode.
+            // In phone mode, the user must manually confirm via the SOS button.
+            if (detectionMode === 'car') {
+                triggerConfirmationTimeout();
+            } else {
+                console.log('Phone mode: emergency sequence requires manual SOS confirmation');
+            }
         }, 30000));
     }, 3000));
 }
@@ -2891,7 +2882,19 @@ window.toggleAccidentHeatmap = toggleAccidentHeatmap;
 
     if (callNowBtn) {
         callNowBtn.addEventListener('click', () => {
-            initiateEmergencyResponse();
+            // Clear any running countdown timer
+            if (confirmationCountdown) {
+                clearInterval(confirmationCountdown);
+                confirmationCountdown = null;
+            }
+            // Hide crash alert overlay
+            const overlay = document.getElementById('crash-alert-overlay');
+            if (overlay) {
+                overlay.classList.remove('visible');
+                overlay.classList.add('hidden');
+            }
+            // Show fake emergency dialing simulation
+            initiateEmergencyDialingSequence();
         });
     }
 
