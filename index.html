@@ -250,6 +250,16 @@
                         </div>
                         <input type="checkbox" id="crash-detection-toggle">
                     </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <label for="detection-mode-select">Detection Mode</label>
+                            <small style="display: block; color: var(--text-muted); font-size: 11px; margin-top: 2px;">Car: auto emergency on impact · Phone: manual SOS required</small>
+                        </div>
+                        <select id="detection-mode-select">
+                            <option value="car">Car (auto emergency)</option>
+                            <option value="phone">Phone (manual SOS)</option>
+                        </select>
+                    </div>
                     <div class="setting-item" style="border-top: 1px solid var(--panel-border); padding-top: 16px; flex-direction: column; align-items: stretch; gap: 10px;">
                         <label style="font-weight: 600;">Rescue Mesh (SOS Relay)</label>
                         <div id="mesh-status" class="mesh-status" style="display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--panel-bg); border-radius: 6px;">

@@ -1513,6 +1513,17 @@ document.addEventListener('DOMContentLoaded', async function() {
         });
     }
 
+    // Detection mode select functionality
+    const detectionModeSelect = document.getElementById('detection-mode-select');
+    if (detectionModeSelect) {
+        detectionModeSelect.value = detectionMode;
+        detectionModeSelect.addEventListener('change', (e) => {
+            detectionMode = e.target.value;
+            localStorage.setItem('golden-hour-detection-mode', detectionMode);
+            showNotification(`Detection mode: ${detectionMode === 'car' ? 'Car (auto emergency)' : 'Phone (manual SOS)'}`, 'info');
+        });
+    }
+
     // Crash detection toggle functionality
     if (crashDetectionToggle) {
         crashDetectionToggle.addEventListener('change', (e) => {
@@ -1567,6 +1578,11 @@ document.addEventListener('DOMContentLoaded', async function() {
 // Crash detection state
 let crashDetectionActive = false;
 let impactDetected = false;
+
+// Detection mode: 'car' (full auto) or 'phone' (manual confirmation required)
+// Persisted so the choice survives reloads. Defaults to 'car' to preserve
+// existing behavior for dedicated in-car units.
+let detectionMode = localStorage.getItem('golden-hour-detection-mode') || 'car';
 let stationaryTimer = null;
 let confirmationCountdown = null;
 let countdownInterval = null;
@@ -1594,7 +1610,12 @@ function checkForImpact(acceleration) {
         impactDetected = true;
         stationaryCounter = 0;
         console.log(`Impact detected! g-force: ${gForce.toFixed(2)}g`);
-        startStationaryDetection();
+
+        // In phone mode, impact is flagged but does NOT auto-start the
+        // emergency sequence — the user must manually confirm via the SOS button.
+        if (detectionMode === 'car') {
+            startStationaryDetection();
+        }
     } else if (!isImpact && impactDetected) {
         // Impact ended, reset
         impactDetected = false;
@@ -2166,7 +2187,9 @@ function updateSpeed(speedKmh) {
         if (simulatedSpeed < 10 && impactDetected) {
             // Vehicle has nearly stopped after impact
             stationaryCounter++;
-            if (stationaryCounter >= 30 && !confirmationCountdown) {
+            // Only auto-trigger the emergency sequence in car mode.
+            // In phone mode, the user must manually confirm via SOS.
+            if (stationaryCounter >= 30 && !confirmationCountdown && detectionMode === 'car') {
                 triggerConfirmationTimeout();
             }
         }
@@ -2286,7 +2309,11 @@ function initCrashDetection() {
     startAccelerometerMonitoring();
     startGpsMonitoring();
 
-    showNotification('Crash detection active', 'info');
+    if (detectionMode === 'car') {
+        showNotification('Crash detection active', 'info');
+    } else {
+        showNotification('Impact alerts enabled (manual SOS required)', 'info');
+    }
 }
 
 // ============================================
