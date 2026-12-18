@@ -11,6 +11,8 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **Quick Location Buttons** — Kolkata, Mumbai, Delhi, Bengaluru, Chennai
 - **Haversine Distance + ETA** — Great-circle distance with 20 km/h speed estimate for travel time
 - **Results Panel** — Sorted by distance, shows ICU/CCU/General bed counts, distance, and ETA
+- **Accident Heatmap** — Visualizes accident clusters across India (60 accidents, 5 clusters)
+- **Rescue Mesh** — Peer-to-peer WebRTC network for SOS relay (sendMeshSOS, getMeshPeerCount)
 
 ### Hospital Data (137 entries)
 - **28 States/UTs** covered across India
@@ -28,6 +30,7 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **Specialty Filter**: All / Neurosurgery / Orthopedics / Emergency
 - **ICU Availability Toggle** — Require hospitals with available ICU beds
 - **Patient Age Input** — For triage context
+- **First Aid Steps** — Contextual help overlay (draggable, positioned top-center over map)
 
 ### Actions & Emergency Integration
 - **Call Ambulance (108)** — `tel:` links in result cards and detail modals
@@ -36,11 +39,13 @@ Emergency hospital routing web application for All-India trauma center discovery
 - **View All on Map** — Toggle to show all 137 hospital markers
 - **Refresh Availability** — Simulated real-time bed availability updates
 - **Share Current Session** — Web Share API (fallback to clipboard) generating `?lat=&lng=&q=` URL
+- **Emergency Dialing Sequence** — 30-second countdown → fake dialing window → SMS sent popup → emergency response (60s post-impact countdown)
+- **Settings Modal** — Auto-closes immediately on crash simulation click
 
 ### Favorites & Comparison
 - **Star Icon Favorite** — Click ★/☆ in result cards to save hospitals (persisted in `localStorage` under `golden-hour-favorites`)
 - **Compare Hospitals** — Side-by-side comparison panel for two hospitals
-- **Patient Type Selector** — Road Accident / Bleeding / Cardiac / Trauma with first-aid steps overlay (draggable, positioned top-center over map)
+- **Patient Type Selector** — Road Accident / Bleeding / Cardiac / Trauma with first-aid steps overlay
 
 ## Quick Start
 
@@ -85,11 +90,58 @@ All 137 hospitals are real, named facilities from verified public sources and go
 - Specialties array, services array
 - Emergency contact (108)
 - Rating (3.5–4.8)
+- Emergency contact (108)
+
+## Emergency Disclaimer
+
+This tool assists in locating nearby trauma centers. In a real emergency, call **108** (India) or your local emergency number immediately. Do not rely solely on this application for life-critical decisions.
+
+## Features in Detail
+
+### Crash Simulation & Emergency Sequence
+- **3-second impact detection** — Accelerometer threshold (4.2g+) triggers crash simulation
+- **30-second post-impact countdown** — Visible timer in sensors overlay with MM:SS format
+- **Centered crash alert overlay** — Full-screen modal with 60-second countdown
+- **Fake emergency dialing window** — "Dialing 108..." UI with progress bar for 3 seconds
+- **SMS sent popup** — "SMS sent to your emergency contact number." message after 3 seconds
+- **Emergency response** — `initiateEmergencyResponse()` called after 8 seconds total
+- **Settings auto-close** — Modal and dropdown close immediately on crash simulation click
+
+### Sensor Simulation
+- **Accelerometer monitoring** — Real-time 3g threshold detection
+- **GPS speed monitoring** — Detects vehicle motion
+- **Stationary detection** — Confirms no movement for 30 seconds post-impact
+- **Visible 30-second countdown** — Below accelerometer in sensors overlay
+- **Auto crash detection** — Toggle to enable/disable simulation
+
+### Rescue Mesh (WebRTC)
+- **SOS Relay** — `sendMeshSOS()` broadcasts emergency location to nearby peers
+- **Peer Connection** — `connectRescueMesh()` establishes WebRTC connection
+- **Mesh Status** — Shows active peer count and connection health
+- **SOS Message Handling** — `handleMeshMessage()` processes incoming SOS alerts
+
+### Patient Profile Management
+- **IndexedDB Storage** — Patient profiles and bystander photos persist across sessions
+- **Bystander Photo Upload** — `analyzeScenePhoto()` processes user-submitted photos
+- **Scene Analysis** — `renderSceneAnalysis()` displays damage indicators and health hazards
+- **Profile Summary** — `getPatientProfileSummary()` shows key medical information
+
+### Emergency Response
+- **108 Emergency Call** — `callEmergencyNumber()` opens tel: links
+- **SMS to Contacts** — `sendSMSToContacts()` sends message to emergency contacts stored in localStorage
+- **Auto Emergency Response** — `initiateEmergencyResponse()` handles final response trigger
+
+## Browser Compatibility
+
+- Works in all modern browsers (Chrome, Firefox, Safari, Edge)
+- Requires geolocation permission for current location feature
+- Fallback directions use Google Maps (no API key needed)
+- SMS functionality requires device support for tel: and SMS protocols
 
 ## License
 
 MIT — Free to use, modify, and distribute.
 
----
+## Emergency Disclaimer
 
-**Emergency Disclaimer**: This tool assists in locating nearby trauma centers. In a real emergency, call **108** (India) or your local emergency number immediately. Do not rely solely on this application for life-critical decisions.
+This tool assists in locating nearby trauma centers. In a real emergency, call **108** (India) or your local emergency number immediately. Do not rely solely on this application for life-critical decisions.

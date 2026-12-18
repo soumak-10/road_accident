@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
           integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
           crossorigin=""/>
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=7">
     <meta name="description" content="Golden Hour Router - Find nearest trauma centers within the critical first hour of emergency medical care">
 </head>
 <body>
@@ -27,6 +27,15 @@
         <!-- Input Panel -->
         <div class="input-panel" id="input-panel">
             <div class="panel-header">
+                <div class="header-left">
+                    <button id="menu-btn" class="menu-btn" aria-label="Menu">
+                        <span class="hamburger">
+                            <span class="line"></span>
+                            <span class="line"></span>
+                            <span class="line"></span>
+                        </span>
+                    </button>
+                </div>
                 <h1>Emergency Response</h1>
                 <span class="emergency-badge">🚨 CRITICAL CARE</span>
             </div>
@@ -92,7 +101,18 @@
         </div>
 
         <!-- Map Container -->
-        <div id="map" class="map-container"></div>
+        <div id="map" class="map-container">
+            <!-- Live Sensors Overlay (shown during crash simulation) -->
+            <div class="sensors-overlay hidden" id="sensors-overlay">
+                <h3>LIVE SENSORS (demo)</h3>
+                <div class="sensor-data">
+                    <p>Speed: <span id="sensors-speed">0 km/h</span></p>
+                    <p>GPS: <span id="sensors-gps">ON</span></p>
+                    <p>Accelerometer: <span id="sensors-accel">Still: 30 / 30 s</span></p>
+                    <p id="sensors-countdown" style="color: var(--accent); font-weight: bold;"></p>
+                </div>
+            </div>
+        </div>
 
         <!-- Results Panel -->
         <div class="results-panel" id="results-panel">
@@ -125,6 +145,198 @@
         <div class="modal-content">
             <span id="close-modal" class="close">&times;</span>
             <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Patient Profile Modal -->
+    <div id="patient-profile-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-patient-profile" class="close">&times;</span>
+            <div id="patient-profile-body">
+                <h3>Patient Profile</h3>
+                <p>Save your info to reduce gathering time during emergencies</p>
+                <div class="profile-form">
+                    <div class="form-group">
+                        <label for="profile-name">Name</label>
+                        <input type="text" id="profile-name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-phone">Phone Number</label>
+                        <input type="tel" id="profile-phone" placeholder="Enter your phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-emergency">Emergency Number</label>
+                        <input type="tel" id="profile-emergency" placeholder="Enter emergency contact">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-blood-type">Blood Type</label>
+                        <select id="profile-blood-type">
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="Unknown">Unknown</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-age-input">Age</label>
+                        <input type="number" id="profile-age-input" min="0" max="120" value="35">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-height">Height</label>
+                        <input type="text" id="profile-height" placeholder="e.g., 5'9\" or 175 cm">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-weight">Weight</label>
+                        <input type="text" id="profile-weight" placeholder="e.g., 75 kg or 165 lbs">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-address">Address</label>
+                        <input type="text" id="profile-address" placeholder="Enter your address">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-disabilities">Medical Disabilities (if any)</label>
+                        <input type="text" id="profile-disabilities" placeholder="e.g., Diabetes, Asthma, etc.">
+                    </div>
+                </div>
+                <div class="profile-actions">
+                    <button id="save-profile-btn" class="secondary-btn">Save Profile</button>
+                    <button id="clear-profile-btn" class="secondary-btn" style="margin-left: 8px;">Clear</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Us Modal -->
+    <div id="about-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-about" class="close">&times;</span>
+            <div id="about-body">
+                <h3>About Golden Hour Router</h3>
+                <p>Golden Hour Router helps find the nearest trauma centers within the critical first hour of emergency medical care.</p>
+                <h4 style="margin-top: 16px; margin-bottom: 8px;">Features:</h4>
+                <ul style="margin: 0; padding-left: 20px; line-height: 1.6;">
+                    <li>Find nearest trauma centers based on your location</li>
+                    <li>Real-time availability of ICU beds and trauma levels</li>
+                    <li>Route planning and emergency contact information</li>
+                    <li>Medical emergency services for all of India</li>
+                </ul>
+                <p style="margin-top: 16px; font-size: 12px; color: #6c757d;">
+                    Golden Hour Router is designed to support emergency medical response in India.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-settings" class="close">&times;</span>
+            <div id="settings-body">
+                <h3>Settings</h3>
+                <div class="settings-options">
+                    <div class="setting-item">
+                        <label for="theme-toggle">Dark Mode</label>
+                        <input type="checkbox" id="theme-toggle">
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <label for="crash-detection-toggle">Auto Crash Detection</label>
+                            <small style="display: block; color: var(--text-muted); font-size: 11px; margin-top: 2px;">Uses sensors to detect impacts</small>
+                        </div>
+                        <input type="checkbox" id="crash-detection-toggle">
+                    </div>
+                    <div class="setting-item" style="border-top: 1px solid var(--panel-border); padding-top: 16px; flex-direction: column; align-items: stretch; gap: 10px;">
+                        <label style="font-weight: 600;">Rescue Mesh (SOS Relay)</label>
+                        <div id="mesh-status" class="mesh-status" style="display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--panel-bg); border-radius: 6px;">
+                            <span id="mesh-status-indicator" class="status-indicator" style="width: 10px; height: 10px; border-radius: 50%; background: #dc3545;"></span>
+                            <span id="mesh-status-text" style="font-size: 13px; color: var(--text-muted);">Disconnected</span>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <button id="mesh-connect-btn" class="secondary-btn" style="flex: 1;">Connect Mesh</button>
+                            <button id="mesh-disconnect-btn" class="secondary-btn" style="flex: 1; display: none;">Disconnect</button>
+                        </div>
+                        <div id="mesh-peer-list" style="max-height: 150px; overflow-y: auto; margin-top: 8px; font-size: 12px; color: var(--text-muted);">
+                            <span style="display: block; text-align: center; padding: 8px;">No peers connected</span>
+                        </div>
+                    </div>
+                    <div class="setting-item" style="border-top: 1px solid var(--panel-border); padding-top: 16px; flex-direction: column; align-items: stretch; gap: 10px;">
+                        <label style="font-weight: 600;">Demonstration</label>
+                        <button id="simulate-crash-btn" class="secondary-btn" style="width: 100%; background: #e9ecef; border-color: #dee2e6;">
+                            Simulate Vehicle Crash
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rescue Shadow Modal: Bystander Photo Upload -->
+    <div id="rescue-shadow-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-rescue-shadow" class="close">&times;</span>
+            <div id="rescue-shadow-body">
+                <h3>Bystander Photo Upload</h3>
+                <p>Upload a photo of the incident scene for AI analysis. This helps first responders assess the situation.</p>
+                <div id="photo-preview-container" style="margin-top: 16px; display: none;">
+                    <img id="photo-preview" style="max-width: 100%; max-height: 200px; border-radius: 8px; margin-bottom: 12px;">
+                </div>
+                <div class="upload-area" id="photo-upload-area" style="
+                    border: 2px dashed var(--border-color);
+                    border-radius: 12px;
+                    padding: 24px;
+                    text-align: center;
+                    cursor: pointer;
+                    transition: all 0.2s;
+                ">
+                    <div style="font-size: 32px; margin-bottom: 8px;">📸</div>
+                    <p style="margin: 0 0 8px; color: var(--text-muted);">
+                        <span id="upload-text">Tap to upload photo</span>
+                        <span id="file-info" style="display: block; font-size: 12px; color: #6c757d;"></span>
+                    </p>
+                    <input type="file" id="photo-input" accept="image/*" style="display: none;">
+                </div>
+                <div id="ai-analysis-section" style="margin-top: 16px; display: none;">
+                    <h4 style="margin: 0 0 8px; font-size: 14px;">AI Scene Analysis</h4>
+                    <div id="ai-status" style="font-size: 13px; color: var(--text-muted); padding: 8px;">
+                        Analyzing scene...
+                    </div>
+                    <div id="ai-results" style="margin-top: 8px; padding: 12px; background: var(--panel-bg); border-radius: 8px; display: none;">
+                        <div style="font-weight: 600; margin-bottom: 8px;">Analysis Results:</div>
+                        <div id="ai-damage-indicators" style="font-size: 12px; line-height: 1.5;"></div>
+                        <div id="ai-health-hazard" style="font-size: 12px; margin-top: 8px; padding: 8px; background: #fff3cd; border-radius: 6px;"></div>
+                        <div id="ai-injuries" style="font-size: 12px; margin-top: 8px; padding: 8px; background: #f8d7da; border-radius: 6px;"></div>
+                        <div id="ai-location" style="font-size: 12px; margin-top: 8px; padding: 8px; background: #d1ecf1; border-radius: 6px; display: none;"></div>
+                    </div>
+                </div>
+                <div id="relay-section" style="margin-top: 16px; padding: 12px; background: #e7f3ff; border-radius: 8px; display: none;">
+                    <p style="margin: 0; font-size: 12px; color: #0056b3;">
+                        📡 Photo and analysis relayed to nearby SOS network participants via Rescue Mesh.
+                    </p>
+                </div>
+                <button id="close-rescue-shadow-btn" class="secondary-btn" style="margin-top: 16px; width: 100%;">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Crash Alert Overlay -->
+    <div id="crash-alert-overlay" class="crash-alert-overlay hidden">
+        <div class="crash-alert-content">
+            <div class="crash-alert-icon">⚠️</div>
+            <h2>Are you OK?</h2>
+            <p class="crash-alert-text">Emergency services will be called in:</p>
+            <div id="crash-countdown" class="crash-countdown">0:32</div>
+            <div class="crash-actions">
+                <button id="i-am-safe-btn" class="i-am-safe-btn">I'm OK - Cancel</button>
+                <button id="call-now-btn" class="call-now-btn">Send help now</button>
+            </div>
+            <div id="emergency-contact-notice" class="emergency-contact-notice">
+                SMS with location will be sent to your saved emergency contact.
+            </div>
         </div>
     </div>
 
@@ -173,6 +385,7 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
             integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
             crossorigin=""></script>
-    <script src="app.js?v=4"></script>
+    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+    <script src="app.js?v=15"></script>
 </body>
 </html>
